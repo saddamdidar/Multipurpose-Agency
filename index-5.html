@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizi – Creative Agency And Personal Portfolio</title>
+
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- plugin css -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="assets/css/spacing.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:700&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/preloader.css">
+
+    <!-- fav icon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/fav-icon/favicon30f4.svg?v=3">
+</head>
+
+<body class="pt-magic-cursor">
+
+    <!-- preloader start -->
+    <div id="preloader">
+        <div id="ctn-preloader" class="ctn-preloader">
+            <div class="animation-preloader">
+                <div class="spinner-wrap">
+                    <div class="spinner"></div>
+                    <div class="txt-percent"><span id="preloader-percent">1</span>%</div>
+                </div>
+                <div class="txt-loading">
+                    <span data-text-preloader="F" class="letters-loading">F</span>
+                    <span data-text-preloader="A" class="letters-loading">A</span>
+                    <span data-text-preloader="I" class="letters-loading">I</span>
+                    <span data-text-preloader="Z" class="letters-loading">Z</span>
+                    <span data-text-preloader="I" class="letters-loading">I</span>
+                </div>
+            </div>
+            <div class="loader-section section-left"></div>
+            <div class="loader-section section-right"></div>
+        </div>
+    </div>
+    <!-- preloader end -->
+    <!-- magic cursor start -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- magic cursor end -->
+
+    <!-- pt-offcanvas-area-start -->
+    <div class="pt-offcanvas-area">
+        <div class="pt-offcanvas">
+            <div class="pt-offcanvas-top d-flex align-items-center justify-content-between">
+                <div class="pt-offcanvas-logo">
+                    <a href="index.html">
+                        <img src="assets/img/logo/main-logo-black.png" alt="Faizi Logo">
+                    </a>
+                </div>
+                <div class="pt-offcanvas-close-btn">
+                    <button type="button" aria-label="Close menu">
+                        <svg width="37" height="38" viewBox="0 0 37 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.19141 9.80762L27.5762 28.1924" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.19141 28.1924L27.5762 9.80761" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="pt-offcanvas-content d-none d-xl-block">
+                <h3 class="pt-offcanvas-title">Hello There!</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit,</p>
+            </div>
+            <div class="pt-offcanvas-menu d-xl-none">
+                <nav></nav>
+            </div>
+            <div class="pt-offcanvas-gallery d-none d-xl-block">
+                <div class="row gx-2">
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-01.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-02.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-03.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-04.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-offcanvas-contact">
+                <h3 class="pt-offcanvas-title sm">Information</h3>
+                <ul>
+                    <li><a href="tel:+42077001007">+ 4 20 7700 1007</a></li>
+                    <li><a href="mailto:hello@faizi.com">hello@faizi.com</a></li>
+                    <li><a href="#">Avenue de Roma 158b, Lisboa</a></li>
+                </ul>
+            </div>
+            <div class="pt-offcanvas-social">
+                <h3 class="pt-offcanvas-title sm">Follow Us</h3>
+                <ul>
+                    <li>
+                        <a href="#">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.25 1.5H4.75C2.95507 1.5 1.5 2.95507 1.5 4.75V11.25C1.5 13.0449 2.95507 14.5 4.75 14.5H11.25C13.0449 14.5 14.5 13.0449 14.5 11.25V4.75C14.5 2.95507 13.0449 1.5 11.25 1.5Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M10.6016 7.5907C10.6818 8.13166 10.5894 8.68414 10.3375 9.16955C10.0856 9.65497 9.68711 10.0486 9.19862 10.2945C8.71014 10.5404 8.15656 10.6259 7.61663 10.5391C7.0767 10.4522 6.57791 10.1972 6.19121 9.81055C5.80451 9.42385 5.54959 8.92506 5.46271 8.38513C5.37583 7.8452 5.46141 7.29163 5.70728 6.80314C5.95315 6.31465 6.34679 5.91613 6.83221 5.66425C7.31763 5.41238 7.87011 5.31998 8.41107 5.4002C8.96287 5.48202 9.47372 5.73915 9.86817 6.1336C10.2626 6.52804 10.5197 7.0389 10.6016 7.5907Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M11.5742 4.42578H11.5842" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M2.50589 12.7494C4.57662 16.336 9.16278 17.5648 12.7494 15.4941C14.2113 14.65 15.2816 13.388 15.8962 11.9461C16.7895 9.85066 16.7208 7.37526 15.4941 5.25063C14.2674 3.12599 12.1581 1.82872 9.89669 1.55462C8.34063 1.366 6.71259 1.66183 5.25063 2.50589C1.66403 4.57662 0.435172 9.16278 2.50589 12.7494Z"
+                                    stroke="currentColor" stroke-width="1.5" />
+                                <path
+                                    d="M12.7127 15.4292C12.7127 15.4292 12.0086 10.4867 10.5011 7.87559C8.99362 5.26451 5.28935 2.57155 5.28935 2.57155M5.68449 15.6124C6.79553 12.2606 12.34 8.54524 16.3975 9.43537M12.311 2.4082C11.1953 5.72344 5.75732 9.38453 1.71875 8.58915"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg width="18" height="11" viewBox="0 0 18 11" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M1 5.5715H6.33342C7.62867 5.5715 8.61917 6.56199 8.61917 7.85725C8.61917 9.15251 7.62867 10.143 6.33342 10.143H1.76192C1.30477 10.143 1 9.83823 1 9.38108V1.76192C1 1.30477 1.30477 1 1.76192 1H5.5715C6.86676 1 7.85725 1.99049 7.85725 3.28575C7.85725 4.58101 6.86676 5.5715 5.5715 5.5715H1Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"></path>
+                                <path
+                                    d="M10.9062 7.09454H17.0016C17.0016 5.41832 15.6301 4.04688 13.9539 4.04688C12.2777 4.04688 10.9062 5.41832 10.9062 7.09454ZM10.9062 7.09454C10.9062 8.77076 12.2777 10.1422 13.9539 10.1422H15.2492"
+                                    stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                <path d="M16.1125 1.44434H11.668" stroke="currentColor" stroke-width="1.2"
+                                    stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg width="18" height="14" viewBox="0 0 18 14" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.75 13H5.25C3 13 1.5 11.5 1.5 9.25V4.75C1.5 2.5 3 1 5.25 1H12.75C15 1 16.5 2.5 16.5 4.75V9.25C16.5 11.5 15 13 12.75 13Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M8.70676 5.14837L10.8006 6.40465C11.5543 6.90716 11.5543 7.66093 10.8006 8.16344L8.70676 9.41972C7.86923 9.92224 7.19922 9.50348 7.19922 8.5822V6.06964C7.19922 4.98086 7.86923 4.64585 8.70676 5.14837Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="pt-offcanvas-overlay"></div>
+    <!-- pt-offcanvas-area-end -->
+
+    <!-- header start -->
+    <header id="header-sticky" class="pt-ca-header-area pt-ma-header-area">
+        <div class="container-fluid custom_container">
+            <div class="row align-items-center">
+
+                <!-- logo -->
+                <div class="col-xl-2 col-6">
+                    <div class="pt-ca-header-logo">
+                        <a href="index.html">
+                            <img src="assets/img/logo/main-logo-black.png" alt="Faizi Logo">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- main menu -->
+                <div class="col-xl-8 d-none d-xl-block">
+                    <div class="pt-header-menu pt-header-menu-2">
+                        <ul class="d-flex align-items-center justify-content-center">
+                            <li class="common__border">
+                                <a href="#">
+                                    Home
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="index.html">
+                                            Creative Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-2.html">
+                                            Marketing Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-3.html">
+                                            Modern Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-4.html">
+                                            Digital Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-5.html">
+                                            Creative Studio
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-6.html">
+                                            Personal Portfolio
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="common__border">
+                                <a href="about-us.html">
+                                    About Us
+                                </a>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Services
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="service-one.html">
+                                            Service 01
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="service-two.html">
+                                            Service 02
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="service-details.html">
+                                            Service Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Pages
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu pt-sub-menu-2">
+                                    <li>
+                                        <a href="our-faq.html">
+                                            Our Faq
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="portfolio-two.html">
+                                            Portfolio Two
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="our-team.html">
+                                            Our Team
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="portfolio-three.html">
+                                            Portfolio Three
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="team-details.html">
+                                            Team details
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="portfolio-details.html">
+                                            Portfolio Details
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="portfolio-one.html">
+                                            Portfolio One
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="404-page.html">
+                                            404 Page
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Blog
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="blog-standard.html">
+                                            Blog Standard
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-sidebar.html">
+                                            Blog sidebar
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-details.html">
+                                            Blog Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="contact.html">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- nav btn -->
+                <div class="col-xl-2 col-6">
+                    <div class="pt-ca-header-btn text-end">
+                        <button type="button" class="pt-offcanvas-open-btn">
+                            <svg width="28" height="18" viewBox="0 0 28 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="4" cy="4" r="3.5" stroke="black" />
+                                <circle cx="4" cy="14" r="4" stroke="black" />
+                                <circle cx="24" cy="4" r="4" stroke="black" />
+                                <circle cx="24" cy="14" r="3.5" stroke="black" />
+                                <circle cx="14" cy="4" r="3.5" stroke="black" />
+                                <circle cx="14" cy="14" r="3.5" stroke="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header end -->
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+
+            <main>
+
+                <!-- hero start -->
+                <section class="pt-ca-hero-area pt-cs-hero-area before_none pt-gray-bg-7 pb-0 pt-210">
+                    <div class="container pt-overflow-visible">
+                        <div class="d-grid grid-cols-12 gap-4">
+                            <div class="col-span-8 lg-span-7 md-span-6 xs-span-12">
+                                <div class="pt-cs-hero-left-content">
+                                    <h1 class="pt-cs-hero-title mb-70 split-char">
+                                        digital creativity
+                                        <span>
+                                            that sparks
+                                            <img class="rotate_animation" src="assets/img/shape/3d-shape.svg"
+                                                alt="3d-shape">
+                                        </span>
+                                        results.
+                                    </h1>
+
+                                    <div
+                                        class="pt-da-hero-action-wrap pt-cs-hero-action-wrap d-flex align-items-center gap-0">
+
+                                        <div class="pt-showcase-3-view-all-btn pt-da-hero-btn-circle pt-cs-hero-btn-circle d-flex flex-column align-items-center justify-content-center col-xl-2 ml-130 pt_fade_anim"
+                                            data-delay=".5" data-fade-from="top" data-ease="bounce">
+                                            <a href="about-us.html" target="_blank"
+                                                class="pt_common_btn button__stroke" data-block="button">
+                                                <span class="button__flair"></span>
+                                                <span
+                                                    class="button__label d-flex align-items-center gap-2 flex-column">Learn
+                                                    <br>
+                                                    more
+                                                    <svg class="d-block" width="16" height="17" viewBox="0 0 16 17"
+                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M15.7767 7.45005C15.9198 7.60217 16 7.80764 16 8.02177C16 8.2359 15.9198 8.44137 15.7767 8.59351L8.92138 15.8154C8.77516 15.9627 8.58094 16.0453 8.37867 16.0461C8.27759 16.0456 8.17746 16.0253 8.08351 15.9859C7.94489 15.9246 7.8266 15.8213 7.74358 15.6892C7.66056 15.5571 7.61651 15.4021 7.61698 15.2437V8.82421H0.761697C0.559684 8.82421 0.365942 8.73968 0.223096 8.58918C0.0802502 8.43869 0 8.2346 0 8.02177C0 7.80896 0.0802502 7.60485 0.223096 7.45437C0.365942 7.30388 0.559684 7.21935 0.761697 7.21935H7.61698V0.79985C7.61651 0.64143 7.66056 0.486407 7.74358 0.354318C7.8266 0.222228 7.94489 0.118984 8.08351 0.0575969C8.2242 -0.000214525 8.37756 -0.0148812 8.52585 0.0152958C8.67412 0.0454711 8.81125 0.119257 8.92138 0.228116L15.7767 7.45005Z"
+                                                            fill="currentColor" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+
+                                        <div class="ml-73 pt-cs-hero-desc">
+                                            <p class="text-anim">
+                                                at vero eos et accusamus et iusto odio dignissim <br>
+                                                ducimus qui blanditiis praesentium voluptatum <br>
+                                                deleniti atque corrupti quos dolores et quas <br>
+                                                molestias excepturi sint occaecati
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-4 lg-span-5 md-span-6 xs-span-12">
+                                <div class="pt-cs-hero-img">
+
+                                    <div class="swiper pt-cs-hero-swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-01.jpg" alt="Slide 1">
+                                            </div>
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-02.jpg" alt="Slide 2">
+                                            </div>
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-03.jpg" alt="Slide 3">
+                                            </div>
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-04.jpg" alt="Slide 4">
+                                            </div>
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-05.jpg" alt="Slide 5">
+                                            </div>
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-06.jpg" alt="Slide 6">
+                                            </div>
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-01.jpg" alt="Slide 7">
+                                            </div>
+                                            <div class="swiper-slide"><img
+                                                    src="assets/img/hero/home-05-hero/hero-02.jpg" alt="Slide 8">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-cs-hero-lines">
+                        <svg width="1920" height="63" viewBox="0 0 1920 63" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <rect width="1920" height="2" transform="matrix(1 0 0 -1 0 63)" fill="#F2F2F2" />
+                            <rect width="1920" height="4" transform="matrix(1 0 0 -1 0 53)" fill="#F2F2F2" />
+                            <rect width="1920" height="6" transform="matrix(1 0 0 -1 0 41)" fill="#F2F2F2" />
+                            <rect width="1920" height="9" transform="matrix(1 0 0 -1 0 27)" fill="#F2F2F2" />
+                            <rect width="1920" height="10" transform="matrix(1 0 0 -1 0 10)" fill="#F2F2F2" />
+                        </svg>
+                    </div>
+                </section>
+                <!-- hero end -->
+
+
+                <!-- about start -->
+                <div class="pt-cs-about-area mt-160 mb-160">
+                    <div class="container">
+                        <div class="pt-cs-about-top-content">
+                            <div class="d-grid grid-cols-12">
+                                <div class="col-span-3 xs-span-12">
+                                    <div class="pt-section-title-wrapper">
+                                        <!-- Section Badge -->
+                                        <div class="pt__badge__section d-flex align-items-center justify-content-between mt-12 pt_fade_anim"
+                                            data-delay=".3">
+                                            <span class="p-relative ml-10 mb-16">
+                                                know about
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-span-8 xs-span-12 col-start-5">
+                                    <h2 class="pt-section-title fnw-400 pt-lowercase mb-45">
+                                        we connect brand presence, intelligent
+                                        targeting, and contextual storytelling to
+                                        deliver measurable growth.
+                                    </h2>
+                                    <p class=" pt-cs-about-text mb-65 text-anim">
+                                        A design studio is a creative space where designers, artists, and other
+                                        professionals work to create and <br>
+                                        refine visual concepts, products, and projects. The focus of a design studio can
+                                        vary depending <br>
+                                        on the type of design being created, such as graphic design
+                                    </p>
+                                    <div class="pt-ma-about-btn pt_fade_anim" data-delay=".5" data-fade-from="top"
+                                        data-ease="bounce">
+                                        <a href="contact.html" target="_blank" class="pt_common_btn button__stroke"
+                                            data-block="button">
+                                            <span class="button__flair"></span>
+                                            <span class="button__label d-flex align-items-center gap-1">
+                                                Let’s contact
+                                                <img class="pt-spin-icon" src="assets/img/icon/sparkle.svg" alt="">
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-span-3 xs-span-12">
+                                    <div class="pt-cs-about-img pt-cs-about-img-1"
+                                        data-background="assets/img/about/about-02.jpg" data-speed="0.30">
+                                    </div>
+                                </div>
+                                <div class="col-span-3 col-start-7">
+                                    <div class="pt-cs-about-shape d-flex align-items-end h-100 ml-24 bounce_animation">
+                                        <div class="bounce__anim">
+                                            <img class="rotate_animation" src="assets/img/shape/asterisk-black.svg"
+                                                alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-span-3 col-start-10">
+                                    <div class="pt-cs-about-img pt-cs-about-img-2"
+                                        data-background="assets/img/about/about-03.jpg" data-speed="0.30">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- about end -->
+
+
+                <!-- service start -->
+                <section class="pt-cs-about-section pt-gray-bg-7 pt-160 pb-160">
+                    <div class="container">
+                        <h2 class="pt-section-title fnw-400 pt-lowercase mb-105">
+                            from branding to design & digital <br>
+                            experiences, we help ideas grow <br>
+                            into unforgettable brands.
+                        </h2>
+                        <div class="d-grid grid-cols-12 gap-6">
+                            <div class="col-span-4 lg-span-3 md-span-12 xs-span-12">
+                                <!-- Section Badge -->
+                                <div class="pt__badge__section d-flex align-items-center justify-content-between mt-12 pt_fade_anim"
+                                    data-delay=".3">
+                                    <span class="p-relative ml-10 mb-16">
+                                        our services
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="col-span-8 lg-span-9 md-span-12 xs-span-12">
+                                <div class="pt-cs-service-accordion">
+                                    <div class="accordion" id="accordionExample">
+
+                                        <div class="pt-cs-service-accordion-item pt_fade_anim" data-delay=".3">
+                                            <h2 class="accordion-header" id="headingOne">
+                                                <button
+                                                    class="accordion-button collapsed pt-cs-service-accordion-button d-grid grid-cols-12"
+                                                    type="button" data-bs-toggle="collapse"
+                                                    data-bs-target="#collapseOne" aria-expanded="false"
+                                                    aria-controls="collapseOne">
+
+                                                    <span class="pt-cs-service-accordion-dot dot-1"></span>
+
+                                                    <span
+                                                        class="pt-cs-service-accordion-content col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-10">
+                                                        branding designing
+                                                        <span>effortless execution, rapid results</span>
+                                                    </span>
+
+                                                    <span class="pt-cs-service-accordion-icon">
+                                                        <svg width="19" height="15" viewBox="0 0 19 15" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+
+                                                            <path d="M0 7.49976H16.9887" stroke="black"
+                                                                stroke-width="1.5" stroke-miterlimit="10" />
+
+                                                            <path d="M10.2988 0C10.2988 4.14553 13.8539 7.5 18.2474 7.5"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                            <path
+                                                                d="M18.2474 7.49976C13.8539 7.49976 10.2988 10.8542 10.2988 14.9998"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                        </svg>
+                                                    </span>
+                                                </button>
+                                            </h2>
+
+                                            <div id="collapseOne" class="accordion-collapse collapse" role="region"
+                                                aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+
+                                                <div
+                                                    class="accordion-body pt-cs-service-accordion-body d-grid grid-cols-12">
+
+                                                    <div
+                                                        class="pt-cs-service-accordion-img col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-12">
+
+                                                        <img src="assets/img/services/home-05-service/service-01.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-02.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-03.jpg"
+                                                            alt="">
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="pt-cs-service-accordion-item pt_fade_anim" data-delay=".4">
+                                            <h2 class="accordion-header" id="headingTwo">
+                                                <button
+                                                    class="accordion-button pt-cs-service-accordion-button d-grid grid-cols-12"
+                                                    type="button" data-bs-toggle="collapse"
+                                                    data-bs-target="#collapseTwo" aria-expanded="true"
+                                                    aria-controls="collapseTwo">
+
+                                                    <span class="pt-cs-service-accordion-dot dot-2"></span>
+
+                                                    <span
+                                                        class="pt-cs-service-accordion-content col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-10">
+                                                        website development
+                                                        <span>effortless execution, rapid results</span>
+                                                    </span>
+
+                                                    <span class="pt-cs-service-accordion-icon">
+                                                        <svg width="19" height="15" viewBox="0 0 19 15" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+
+                                                            <path d="M0 7.49976H16.9887" stroke="black"
+                                                                stroke-width="1.5" stroke-miterlimit="10" />
+
+                                                            <path d="M10.2988 0C10.2988 4.14553 13.8539 7.5 18.2474 7.5"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                            <path
+                                                                d="M18.2474 7.49976C13.8539 7.49976 10.2988 10.8542 10.2988 14.9998"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                        </svg>
+                                                    </span>
+                                                </button>
+                                            </h2>
+
+                                            <div id="collapseTwo" class="accordion-collapse collapse show" role="region"
+                                                aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+
+                                                <div
+                                                    class="accordion-body pt-cs-service-accordion-body d-grid grid-cols-12">
+
+                                                    <div
+                                                        class="pt-cs-service-accordion-img col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-12">
+
+                                                        <img src="assets/img/services/home-05-service/service-04.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-05.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-06.jpg"
+                                                            alt="">
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="pt-cs-service-accordion-item pt_fade_anim" data-delay=".5">
+                                            <h2 class="accordion-header" id="headingThree">
+                                                <button
+                                                    class="accordion-button collapsed pt-cs-service-accordion-button d-grid grid-cols-12"
+                                                    type="button" data-bs-toggle="collapse"
+                                                    data-bs-target="#collapseThree" aria-expanded="false"
+                                                    aria-controls="collapseThree">
+
+                                                    <span class="pt-cs-service-accordion-dot dot-3"></span>
+
+                                                    <span
+                                                        class="pt-cs-service-accordion-content col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-10">
+                                                        art direction
+                                                        <span>effortless execution, rapid results</span>
+                                                    </span>
+
+                                                    <span class="pt-cs-service-accordion-icon">
+                                                        <svg width="19" height="15" viewBox="0 0 19 15" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+
+                                                            <path d="M0 7.49976H16.9887" stroke="black"
+                                                                stroke-width="1.5" stroke-miterlimit="10" />
+
+                                                            <path d="M10.2988 0C10.2988 4.14553 13.8539 7.5 18.2474 7.5"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                            <path
+                                                                d="M18.2474 7.49976C13.8539 7.49976 10.2988 10.8542 10.2988 14.9998"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                        </svg>
+                                                    </span>
+                                                </button>
+                                            </h2>
+
+                                            <div id="collapseThree" class="accordion-collapse collapse" role="region"
+                                                aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+
+                                                <div
+                                                    class="accordion-body pt-cs-service-accordion-body d-grid grid-cols-12">
+
+                                                    <div
+                                                        class="pt-cs-service-accordion-img col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-12">
+
+                                                        <img src="assets/img/services/home-05-service/service-07.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-08.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-09.jpg"
+                                                            alt="">
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="pt-cs-service-accordion-item pt_fade_anim" data-delay=".6">
+                                            <h2 class="accordion-header" id="headingFour">
+                                                <button
+                                                    class="accordion-button collapsed pt-cs-service-accordion-button d-grid grid-cols-12"
+                                                    type="button" data-bs-toggle="collapse"
+                                                    data-bs-target="#collapseFour" aria-expanded="false"
+                                                    aria-controls="collapseFour">
+
+                                                    <span class="pt-cs-service-accordion-dot dot-4"></span>
+
+                                                    <span
+                                                        class="pt-cs-service-accordion-content col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-10">
+                                                        motion graphics
+                                                        <span>effortless execution, rapid results</span>
+                                                    </span>
+
+                                                    <span class="pt-cs-service-accordion-icon">
+                                                        <svg width="19" height="15" viewBox="0 0 19 15" fill="none"
+                                                            xmlns="http://www.w3.org/2000/svg">
+
+                                                            <path d="M0 7.49976H16.9887" stroke="black"
+                                                                stroke-width="1.5" stroke-miterlimit="10" />
+
+                                                            <path d="M10.2988 0C10.2988 4.14553 13.8539 7.5 18.2474 7.5"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                            <path
+                                                                d="M18.2474 7.49976C13.8539 7.49976 10.2988 10.8542 10.2988 14.9998"
+                                                                stroke="black" stroke-width="1.5"
+                                                                stroke-miterlimit="10" />
+
+                                                        </svg>
+                                                    </span>
+                                                </button>
+                                            </h2>
+
+                                            <div id="collapseFour" class="accordion-collapse collapse" role="region"
+                                                aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+
+                                                <div
+                                                    class="accordion-body pt-cs-service-accordion-body d-grid grid-cols-12">
+
+                                                    <div
+                                                        class="pt-cs-service-accordion-img col-span-6 col-start-5 lg-col-start-4 md-col-start-4 xs-col-start-1 xs-span-12">
+
+                                                        <img src="assets/img/services/home-05-service/service-01.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-02.jpg"
+                                                            alt="">
+
+                                                        <img src="assets/img/services/home-05-service/service-03.jpg"
+                                                            alt="">
+
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+                <!-- service end -->
+
+                <!-- showcase start -->
+                <section class="pt-cs-showcase-area mt-160 mb-160">
+                    <div class="container">
+                        <div class="pt-cs-showcase-top-content mb-65 d-flex align-items-center justify-content-between">
+                            <div class="pt__badge__section d-flex align-items-center justify-content-between pt_fade_anim"
+                                data-delay=".3">
+                                <span class="p-relative ml-10 ">
+                                    selected works
+                                </span>
+                            </div>
+                            <span class="pt-cs-showcase-badge-meta pt_fade_anim"
+                                data-delay=".3">
+                                [20 — PORTFOLIO — 25]
+                            </span>
+                        </div>
+                        <div class="d-grid grid-cols-12 gap-6">
+                            <div class="col-span-6 xs-span-12 pt_fade_anim" data-delay=".3">
+                                <div class="pt-cs-showcase-img">
+                                    <div class="ripple-image">
+                                        <img src="assets/img/showcase/home-04-showcase/showcase-01.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-6 xs-span-12  pt_fade_anim" data-delay=".5">
+                                <div class="pt-cs-showcase-wrapper">
+                                    <h2 class="pt-cs-showcase-title text-anim">
+                                        browse the work from <br>
+                                        our ever-expanding
+                                    </h2>
+                                    <div class="pt-da-hero-action-wrap d-flex align-items-center">
+
+                                        <div class="pt-showcase-3-view-all-btn pt-cs-showcase-btn-circle d-flex flex-column align-items-center justify-content-center pt_fade_anim"
+                                            data-delay=".5" data-fade-from="top" data-ease="bounce">
+                                            <a href="portfolio-details.html" target="_blank"
+                                                class="pt_common_btn button__stroke bg-white" data-block="button">
+                                                <span class="button__flair"></span>
+                                                <span
+                                                    class="button__label d-flex align-items-center gap-2 flex-column text-black">Learn
+                                                    <br>
+                                                    more
+                                                    <svg class="d-block" width="16" height="17" viewBox="0 0 16 17"
+                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M15.7767 7.45005C15.9198 7.60217 16 7.80764 16 8.02177C16 8.2359 15.9198 8.44137 15.7767 8.59351L8.92138 15.8154C8.77516 15.9627 8.58094 16.0453 8.37867 16.0461C8.27759 16.0456 8.17746 16.0253 8.08351 15.9859C7.94489 15.9246 7.8266 15.8213 7.74358 15.6892C7.66056 15.5571 7.61651 15.4021 7.61698 15.2437V8.82421H0.761697C0.559684 8.82421 0.365942 8.73968 0.223096 8.58918C0.0802502 8.43869 0 8.2346 0 8.02177C0 7.80896 0.0802502 7.60485 0.223096 7.45437C0.365942 7.30388 0.559684 7.21935 0.761697 7.21935H7.61698V0.79985C7.61651 0.64143 7.66056 0.486407 7.74358 0.354318C7.8266 0.222228 7.94489 0.118984 8.08351 0.0575969C8.2242 -0.000214525 8.37756 -0.0148812 8.52585 0.0152958C8.67412 0.0454711 8.81125 0.119257 8.92138 0.228116L15.7767 7.45005Z"
+                                                            fill="currentColor" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                        <div class="pt-da-hero-tags mr-30 pt_fade_anim" data-delay=".3">
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">BRANDING</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">MOTION
+                                                DESIGN</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">ART
+                                                DIRECTION</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">HTML</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">WEB
+                                                DESIGN</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-6 xs-span-12 pt_fade_anim" data-delay=".7">
+                                <div class="pt-cs-showcase-wrapper">
+                                    <h3 class="pt-cs-showcase-title text-anim">
+                                        explore the craft of <br>
+                                        our award-winning
+                                    </h3>
+                                    <div class="pt-da-hero-action-wrap d-flex align-items-center">
+
+                                        <div class="pt-showcase-3-view-all-btn pt-cs-showcase-btn-circle d-flex flex-column align-items-center justify-content-center pt_fade_anim"
+                                            data-delay=".5" data-fade-from="top" data-ease="bounce">
+                                            <a href="portfolio-details.html" target="_blank"
+                                                class="pt_common_btn button__stroke bg-white" data-block="button">
+                                                <span class="button__flair"></span>
+                                                <span
+                                                    class="button__label d-flex align-items-center gap-2 flex-column text-black">Learn
+                                                    <br>
+                                                    more
+                                                    <svg class="d-block" width="16" height="17" viewBox="0 0 16 17"
+                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M15.7767 7.45005C15.9198 7.60217 16 7.80764 16 8.02177C16 8.2359 15.9198 8.44137 15.7767 8.59351L8.92138 15.8154C8.77516 15.9627 8.58094 16.0453 8.37867 16.0461C8.27759 16.0456 8.17746 16.0253 8.08351 15.9859C7.94489 15.9246 7.8266 15.8213 7.74358 15.6892C7.66056 15.5571 7.61651 15.4021 7.61698 15.2437V8.82421H0.761697C0.559684 8.82421 0.365942 8.73968 0.223096 8.58918C0.0802502 8.43869 0 8.2346 0 8.02177C0 7.80896 0.0802502 7.60485 0.223096 7.45437C0.365942 7.30388 0.559684 7.21935 0.761697 7.21935H7.61698V0.79985C7.61651 0.64143 7.66056 0.486407 7.74358 0.354318C7.8266 0.222228 7.94489 0.118984 8.08351 0.0575969C8.2242 -0.000214525 8.37756 -0.0148812 8.52585 0.0152958C8.67412 0.0454711 8.81125 0.119257 8.92138 0.228116L15.7767 7.45005Z"
+                                                            fill="currentColor" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                        <div class="pt-da-hero-tags mr-30 pt_fade_anim" data-delay=".3">
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">BRANDING</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">MOTION
+                                                DESIGN</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">ART
+                                                DIRECTION</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">HTML</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">WEB
+                                                DESIGN</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-6 xs-span-12 pt_fade_anim" data-delay=".9">
+                                <div class="pt-cs-showcase-img">
+                                    <div class="ripple-image">
+                                        <img src="assets/img/showcase/home-04-showcase/showcase-02.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-6 xs-span-12 pt_fade_anim" data-delay="1.1">
+                                <div class="pt-cs-showcase-img">
+                                    <div class="ripple-image">
+                                        <img src="assets/img/showcase/home-04-showcase/showcase-03.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-6 xs-span-12 pt_fade_anim" data-delay="1.3">
+                                <div class="pt-cs-showcase-wrapper">
+                                    <h3 class="pt-cs-showcase-title text-anim">
+                                        see the ideas from <br>
+                                        our fast-growing
+                                    </h3>
+                                    <div class="pt-da-hero-action-wrap d-flex align-items-center">
+
+                                        <div class="pt-showcase-3-view-all-btn pt-cs-showcase-btn-circle d-flex flex-column align-items-center justify-content-center pt_fade_anim"
+                                            data-delay=".5" data-fade-from="top" data-ease="bounce">
+                                            <a href="portfolio-details.html" target="_blank"
+                                                class="pt_common_btn button__stroke bg-white" data-block="button">
+                                                <span class="button__flair"></span>
+                                                <span
+                                                    class="button__label d-flex align-items-center gap-2 flex-column text-black">Learn
+                                                    <br>
+                                                    more
+                                                    <svg class="d-block" width="16" height="17" viewBox="0 0 16 17"
+                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M15.7767 7.45005C15.9198 7.60217 16 7.80764 16 8.02177C16 8.2359 15.9198 8.44137 15.7767 8.59351L8.92138 15.8154C8.77516 15.9627 8.58094 16.0453 8.37867 16.0461C8.27759 16.0456 8.17746 16.0253 8.08351 15.9859C7.94489 15.9246 7.8266 15.8213 7.74358 15.6892C7.66056 15.5571 7.61651 15.4021 7.61698 15.2437V8.82421H0.761697C0.559684 8.82421 0.365942 8.73968 0.223096 8.58918C0.0802502 8.43869 0 8.2346 0 8.02177C0 7.80896 0.0802502 7.60485 0.223096 7.45437C0.365942 7.30388 0.559684 7.21935 0.761697 7.21935H7.61698V0.79985C7.61651 0.64143 7.66056 0.486407 7.74358 0.354318C7.8266 0.222228 7.94489 0.118984 8.08351 0.0575969C8.2242 -0.000214525 8.37756 -0.0148812 8.52585 0.0152958C8.67412 0.0454711 8.81125 0.119257 8.92138 0.228116L15.7767 7.45005Z"
+                                                            fill="currentColor" />
+                                                    </svg>
+                                                </span>
+                                            </a>
+                                        </div>
+                                        <div class="pt-da-hero-tags mr-30 pt_fade_anim" data-delay=".3">
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">BRANDING</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">MOTION
+                                                DESIGN</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">ART
+                                                DIRECTION</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">HTML</a>
+                                            <a href="#"
+                                                class="pt-da-hero-tag-item pt-cs-showcase-tag-item  font-two">WEB
+                                                DESIGN</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- showcase end -->
+
+                <div class="pt-cs-funfact-testimonial-brand-area bg-black">
+                    <!-- fun-fact start -->
+                    <section class="pt-cs-fun-fact-area pt-160 pb-160">
+                        <div class="container">
+                            <div class="d-grid grid-cols-12 justify-items-center gap-6 bounce_animation">
+                                <div class="col-span-3 xs-span-6">
+                                    <div class="pt-cs-fun-fact-content bounce__anim">
+                                        <h3 class="pt-cs-fun-fact-number mb-10">
+                                            <i data-purecounter-duration="3" data-purecounter-end="70"
+                                                class="purecounter">
+                                                70
+                                            </i>+
+                                        </h3>
+                                        <p class="pt-cs-fun-fact-text">successful Projects</p>
+                                    </div>
+                                </div>
+                                <div class="col-span-3 xs-span-6">
+                                    <div class="pt-cs-fun-fact-content bounce__anim">
+                                        <h3 class="pt-cs-fun-fact-number mb-10">
+                                            <i data-purecounter-duration="3" data-purecounter-end="56"
+                                                class="purecounter">
+                                                56
+                                            </i>+
+                                        </h3>
+                                        <p class="pt-cs-fun-fact-text">satisfied Customers</p>
+                                    </div>
+                                </div>
+                                <div class="col-span-3 xs-span-6">
+                                    <div class="pt-cs-fun-fact-content bounce__anim">
+                                        <h3 class="pt-cs-fun-fact-number mb-10">
+                                            <i data-purecounter-duration="3" data-purecounter-end="18"
+                                                class="purecounter">
+                                                18
+                                            </i>+
+                                        </h3>
+                                        <p class="pt-cs-fun-fact-text">years of Experience</p>
+                                    </div>
+                                </div>
+                                <div class="col-span-3 xs-span-6">
+                                    <div class="pt-cs-fun-fact-content bounce__anim">
+                                        <h3 class="pt-cs-fun-fact-number mb-10">
+                                            <i data-purecounter-duration="3" data-purecounter-end="24"
+                                                class="purecounter">
+                                                24
+                                            </i>+
+                                        </h3>
+                                        <p class="pt-cs-fun-fact-text">renovation experts</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- fun-fact end -->
+
+                    <!-- testimonial start -->
+                    <div class="pt-cs-testimonial-area  pb-120">
+                        <div class="container">
+                            <div class="pt-cs-testimonial-slide-active p-relative">
+                                <div class="d-grid grid-cols-12">
+                                    <div class="col-span-8 col-start-3">
+                                        <div class="swiper testimonial-slider-2 mb-60">
+                                            <div class="swiper-wrapper">
+                                                <div class="swiper-slide">
+                                                    <div class="pt-cs-testimonial-text">
+                                                        <p>
+                                                            We are a software development studio that loves <br>
+                                                            building reliable and scalable digital products. We've
+                                                            earned recognition for exceptional code quality <br>
+                                                            and innovative solutions.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <div class="swiper-slide swiper-slide-active">
+                                                    <div class="pt-cs-testimonial-text">
+                                                        <p>
+                                                            We are a software development studio that loves <br>
+                                                            building reliable and scalable digital products. We've
+                                                            earned recognition for exceptional code quality <br>
+                                                            and innovative solutions.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <div class="swiper-slide">
+                                                    <div class="pt-cs-testimonial-text">
+                                                        <p>
+                                                            We are a software development studio that loves <br>
+                                                            building reliable and scalable digital products. We've
+                                                            earned recognition for exceptional code quality <br>
+                                                            and innovative solutions.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="pt-cs-testimonial-navigation">
+                                            <div class="pt-cs-testimonial-button pt-cs-testimonial-button-next">
+                                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M12.75 6.75H0.75" stroke="currentColor" stroke-width="1.5"
+                                                        stroke-linecap="round" stroke-linejoin="round" />
+                                                    <path d="M6.75 0.75L0.75 6.75L6.75 12.75" stroke="currentColor"
+                                                        stroke-width="1.5" stroke-linecap="round"
+                                                        stroke-linejoin="round" />
+                                                </svg>
+                                            </div>
+                                            <div class="pt-cs-testimonial-button pt-cs-testimonial-button-prev">
+                                                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M0.75 6.75H12.75" stroke="currentColor" stroke-width="1.5"
+                                                        stroke-linecap="round" stroke-linejoin="round" />
+                                                    <path d="M6.75 0.75L12.75 6.75L6.75 12.75" stroke="currentColor"
+                                                        stroke-width="1.5" stroke-linecap="round"
+                                                        stroke-linejoin="round" />
+                                                </svg>
+                                            </div>
+                                        </div>
+
+                                        <div class="swiper testimonial-slider">
+                                            <div
+                                                class="swiper-wrapper d-flex align-items-center justify-content-center">
+
+                                                <div class="swiper-slide">
+                                                    <div class="pt-cs-testimonial-img">
+                                                        <img src="assets/img/author/author-02.jpg" alt="author">
+                                                    </div>
+                                                </div>
+
+                                                <div class="swiper-slide swiper-slide-thumb-active">
+                                                    <div class="pt-cs-testimonial-img">
+                                                        <img src="assets/img/author/author-04.jpg" alt="author">
+                                                    </div>
+                                                </div>
+
+                                                <div class="swiper-slide">
+                                                    <div class="pt-cs-testimonial-img">
+                                                        <img src="assets/img/author/author-03.jpg" alt="author">
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- testimonial end -->
+
+
+                    <!-- brand start -->
+                    <div class="pt-cs-brand-area  pb-120">
+                        <div class="swiper pt-brand-active pt_fade_anim" data-delay=".3">
+                            <div class="swiper-wrapper pt-slide-transtion pt-ma-brand-logos">
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_01.png" alt="Logo">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_02.png" alt="Logo">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_03.png" alt="Logo">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_04.png" alt="Logo">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_05.png" alt="Logo">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_06.png" alt="Logo">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_07.png" alt="Logo">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide pt-brand-slide-element">
+                                    <div class="pt-ma-brand-logo-item">
+                                        <img src="assets/img/brand/home-05/brands_08.png" alt="Logo">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- brand end -->
+
+                </div>
+
+                <!-- team section start -->
+                <section class="pt-ca-team-area pt-cs-team-area mt-155 mb-180">
+                    <div class="container">
+                        <!-- team top -->
+                        <div class="pt-ca-team-top mb-85">
+                            <div class="row">
+                                <div class="col-xl-3 col-lg-3 col-12">
+                                    <!-- Section Badge -->
+                                    <div class="pt__badge__section d-flex align-items-center justify-content-between mt-12 pt_fade_anim"
+                                        data-delay=".3">
+                                        <span class="p-relative ml-10">
+                                            our talented team
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="col-xl-7 col-lg-7 col-12">
+                                    <div class="pt-section-title-wrapper">
+                                        <h2 class="pt-section-title pt-lowercase">
+                                            connect with our talented <br>
+                                            team to turn your vision into <br>
+                                            powerful results.
+                                        </h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container max-w-1900">
+                        <!-- team slide area -->
+                        <div class="pt-ca-team-slider">
+                            <div class="swiper team__slider__2">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="pt-ca-team-card">
+                                            <div class="pt-ca-team-img mb-25">
+                                                <a href="our-team.html">
+                                                    <div class="ripple-image">
+                                                        <img src="assets/img/team/team-01.jpg" alt="">
+                                                    </div>
+                                                </a>
+                                            </div>
+                                            <div class="pt-ca-team-author-info">
+                                                <a href="our-team.html"
+                                                    class="pt-ca-team-author-name  mb-8 pb-5 d-inline-block common__border pt-lowercase fns-20 mb-4 ">
+                                                    Nela Vaduri
+                                                </a>
+                                                <div class="pt-ca-team-author-cta  fns-14">Designer</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="pt-ca-team-card">
+                                            <div class="pt-ca-team-img mb-25">
+                                                <a href="our-team.html">
+                                                    <div class="ripple-image">
+                                                        <img src="assets/img/team/team-02.jpg" alt="">
+                                                    </div>
+                                                </a>
+                                            </div>
+                                            <div class="pt-ca-team-author-info">
+                                                <a href="our-team.html"
+                                                    class="pt-ca-team-author-name  mb-8 pb-5 d-inline-block common__border pt-lowercase fns-20 mb-4">
+                                                    boris funala
+                                                </a>
+                                                <div class="pt-ca-team-author-cta  fns-14">Co founder</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="pt-ca-team-card">
+                                            <div class="pt-ca-team-img mb-25">
+                                                <a href="our-team.html">
+                                                    <div class="ripple-image">
+                                                        <img src="assets/img/team/team-03.jpg" alt="">
+                                                    </div>
+                                                </a>
+                                            </div>
+                                            <div class="pt-ca-team-author-info">
+                                                <a href="our-team.html"
+                                                    class="pt-ca-team-author-name  mb-8 pb-5 d-inline-block common__border pt-lowercase fns-20 mb-4">
+                                                    henry pitter
+                                                </a>
+                                                <div class="pt-ca-team-author-cta  fns-14">Co founder</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="pt-ca-team-card">
+                                            <div class="pt-ca-team-img mb-25">
+                                                <a href="our-team.html">
+                                                    <div class="ripple-image">
+                                                        <img src="assets/img/team/team-04.jpg" alt="">
+                                                    </div>
+                                                </a>
+                                            </div>
+                                            <div class="pt-ca-team-author-info">
+                                                <a href="our-team.html"
+                                                    class="pt-ca-team-author-name  mb-8 pb-5 d-inline-block common__border pt-lowercase fns-20 mb-4">
+                                                    paul pitterson
+                                                </a>
+                                                <div class="pt-ca-team-author-cta  fns-14">Developer</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="pt-ca-team-card">
+                                            <div class="pt-ca-team-img mb-25">
+                                                <a href="our-team.html">
+                                                    <div class="ripple-image">
+                                                        <img src="assets/img/team/team-05.jpg" alt="">
+                                                    </div>
+                                                </a>
+                                            </div>
+                                            <div class="pt-ca-team-author-info">
+                                                <a href="our-team.html"
+                                                    class="pt-ca-team-author-name  mb-8 pb-5 d-inline-block common__border pt-lowercase fns-20 mb-4">
+                                                    Emma Collins
+                                                </a>
+                                                <div class="pt-ca-team-author-cta  fns-14">Project Manager</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-slide">
+                                        <div class="pt-ca-team-card">
+                                            <div class="pt-ca-team-img mb-25">
+                                                <a href="our-team.html">
+                                                    <div class="ripple-image">
+                                                        <img src="assets/img/team/team-06.jpg" alt="">
+                                                    </div>
+                                                </a>
+                                            </div>
+                                            <div class="pt-ca-team-author-info">
+                                                <a href="our-team.html"
+                                                    class="pt-ca-team-author-name  mb-8 pb-5 d-inline-block common__border pt-lowercase fns-20 mb-4">
+                                                    Daniel Moore
+                                                </a>
+                                                <div class="pt-ca-team-author-cta  fns-14">UI / UX Designer</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-slide">
+                                        <div class="pt-ca-team-card">
+                                            <div class="pt-ca-team-img mb-25">
+                                                <a href="our-team.html">
+                                                    <div class="ripple-image">
+                                                        <img src="assets/img/team/team-07.jpg" alt="">
+                                                    </div>
+                                                </a>
+                                            </div>
+                                            <div class="pt-ca-team-author-info">
+                                                <a href="our-team.html"
+                                                    class="pt-ca-team-author-name  mb-8 pb-5 d-inline-block common__border pt-lowercase fns-20 mb-4">
+                                                    Sophia Turner
+                                                </a>
+                                                <div class="pt-ca-team-author-cta  fns-14">Frontend Developer</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- team section end -->
+
+
+                <!-- award start -->
+                <section class="pt-cs-award-area mb-160">
+                    <div class="container">
+                        <div class="pt-section-title-wrapper mb-90">
+                            <h2 class="pt-section-title pt-lowercase">
+                                Celebrating a journey of creativity and <br>
+                                achievement here’s a look at the accolades <br>
+                                earned along the way.
+                            </h2>
+                        </div>
+
+                        <div class="d-grid grid-cols-12">
+                            <div class="col-span-9 col-start-4 lg-col-start-1 lg-span-12 md-span-12 xs-span-12">
+                                <div class="pt-cs-award-list">
+                                    <ul>
+                                        <li class="d-flex align-items-center justify-content-between pt_right_anim"
+                                            data-delay=".3">
+                                            <div class="pt-cs-award-list-left-content">
+                                                <span class="mr-30">14</span>
+                                                <span class="mr-94">x</span>
+                                                <span>Awwwards</span>
+                                            </div>
+                                            <div class="pt-cs-award-list-right-content">
+                                                <span>Site of the day</span>
+                                                <span>Mobile excellence</span>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-center justify-content-between pt_right_anim"
+                                            data-delay=".4">
+                                            <div class="pt-cs-award-list-left-content">
+                                                <span class="mr-30">2</span>
+                                                <span class="mr-94">x</span>
+                                                <span>The FWA</span>
+                                            </div>
+                                            <div class="pt-cs-award-list-right-content">
+                                                <span>Independent Of The Year Nominee</span>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-center justify-content-between pt_right_anim"
+                                            data-delay=".5">
+                                            <div class="pt-cs-award-list-left-content">
+                                                <span class="mr-30">5</span>
+                                                <span class="mr-94">x</span>
+                                                <span>CSS Design Awards</span>
+                                            </div>
+                                            <div class="pt-cs-award-list-right-content">
+                                                <span>Site of the day</span>
+                                                <span>Features</span>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-center justify-content-between pt_right_anim"
+                                            data-delay=".6">
+                                            <div class="pt-cs-award-list-left-content">
+                                                <span class="mr-30">3</span>
+                                                <span class="mr-94">x</span>
+                                                <span>The Webby Awards</span>
+                                            </div>
+                                            <div class="pt-cs-award-list-right-content">
+                                                <span>Travel & Lifestyle</span>
+                                                <span>Best Visual Design Honoree</span>
+                                            </div>
+                                        </li>
+                                        <li class="d-flex align-items-center justify-content-between pt_right_anim"
+                                            data-delay=".7">
+                                            <div class="pt-cs-award-list-left-content">
+                                                <span class="mr-30">8</span>
+                                                <span class="mr-94">x</span>
+                                                <span>Forbes E-Volution Awards</span>
+                                            </div>
+                                            <div class="pt-cs-award-list-right-content">
+                                                <span>Design aesthetic winner</span>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- award end -->
+
+            </main>
+
+
+            <!-- footer section start -->
+            <footer class="pt-ca-footer-area pt-ca-footer-3 pt-120 pt-gray-bg">
+                <div class="container">
+                    <div class="pt-ca-footer-widgets pb-120">
+                        <div class="row">
+                            <div class="col-xl-2 col-lg-2 col-md-2 col-6">
+                                <div class="pt-ca-footer-widget pt_fade_anim" data-delay=".3">
+                                    <h3 class="pt-ca-footer-widget-title text-black mb-40">
+                                        Company
+                                    </h3>
+                                    <ul class="pt-ca-footer-widget-link">
+                                        <li><a href="#" class="common__border">Agency</a></li>
+                                        <li><a href="#" class="common__border">Solutions</a></li>
+                                        <li><a href="#" class="common__border">Creative</a></li>
+                                        <li><a href="#" class="common__border">Work</a></li>
+                                        <li><a href="#" class="common__border">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-xl-2 col-lg-2 col-md-2 col-6">
+                                <div class="pt-ca-footer-widget pt-ca-footer-widget-2 pt_fade_anim" data-delay=".5">
+                                    <h3 class="pt-ca-footer-widget-title text-black mb-40">
+                                        Social
+                                    </h3>
+                                    <ul class="pt-ca-footer-widget-link">
+                                        <li><a href="#" class="common__border">Facebook</a></li>
+                                        <li><a href="#" class="common__border">Twitter</a></li>
+                                        <li><a href="#" class="common__border">Dribbble</a></li>
+                                        <li><a href="#" class="common__border">Instagram</a></li>
+                                        <li><a href="#" class="common__border">Pinterest</a></li>
+                                        <li><a href="#" class="common__border">YouTube</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-md-3 col-12">
+                                <div class="pt-ca-footer-widget pt-ca-footer-widget-3 pt_fade_anim" data-delay=".7">
+                                    <h3 class="pt-ca-footer-widget-title text-black mb-40">
+                                        Locations
+                                    </h3>
+                                    <ul class="pt-ca-footer-widget-link">
+                                        <li><a href="#" class="common__border">New York</a></li>
+                                        <li><a href="#" class="common__border">Tornoto</a></li>
+                                        <li><a href="#" class="common__border">Berlin</a></li>
+                                        <li><a href="#" class="common__border">London</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-xl-5 col-lg-5 col-md-5 col-12">
+                                <div class="pt-ca-footer-newsletter pt_fade_anim" data-delay=".9">
+                                    <h4 class="pt-ca-footer-newsletter-desc mb-50">
+                                        Get valuable strategy, culture, and brand <br>
+                                        insights straight to your inbox.
+                                    </h4>
+                                    <form action="#" class="pt-ca-footer-newsletter-form mb-40">
+                                        <div class="pt-ca-footer-newsletter-input-group p-relative">
+                                            <input type="email" placeholder="your email address"
+                                                class="pt-ca-footer-newsletter-input">
+
+                                            <button class="pt-ca-footer-newsletter-form-submit-btn p-absolute">
+                                                <svg width="24" height="18" viewBox="0 0 24 18" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M0.00432195 9.20143L-0.000505184 10.2014L23.141 10.3165L23.1458 9.31655L23.1506 8.31656L0.00914909 8.20144L0.00432195 9.20143Z"
+                                                        fill="black" />
+                                                    <path d="M14.498 0C14.498 4.97463 18.3706 8.99999 23.1564 8.99999"
+                                                        stroke="black" stroke-width="2" stroke-miterlimit="10" />
+                                                    <path d="M23.1564 9C18.3706 9 14.498 13.0254 14.498 18"
+                                                        stroke="black" stroke-width="2" stroke-miterlimit="10" />
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </form>
+                                    <p class="pt-ca-footer-newsletter-note">
+                                        By signing up to receive emails from Motto, you agree to <br>
+                                        our <a href="#">Privacy Policy.</a> We treat your info responsibly. <br>
+                                        Unsubscribe anytime.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="pt-ca-footer-bottom-content d-flex align-items-center justify-content-between pt-37 pb-37">
+                        <div class="pt-ca-footer-copyright-area">
+                            <div class="pt-ca-footer-copyright-text">
+                                <p>©2026 <a href="#" class="text-black">Faizi.</a> All Rights Reserved.</p>
+                            </div>
+                        </div>
+                        <div class="back-to-top-wrapper">
+                            <button type="button" id="back_to_top" class="pt_back_to_top_btn common__border">
+                                Back to top
+                                <svg width="11" height="14" viewBox="0 0 11 14" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M5.41699 12.75V0.75" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M0.75 5.41667L5.41667 0.75L10.0833 5.41667" stroke="currentColor"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </footer>
+            <!-- footer section end -->
+        </div>
+    </div>
+
+
+
+    <!-- script link -->
+    <script src="assets/js/vendor/jquery.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slider-active.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/ScrollSmoother.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/purecounter.js"></script>
+    <script src="assets/js/ripple.js"></script>
+    <script src="assets/js/pace.min.js"></script>
+    <script src="assets/js/preloader.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

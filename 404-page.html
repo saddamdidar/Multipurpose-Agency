@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizi – Creative Agency And Personal Portfolio</title>
+
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- plugin css -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="assets/css/spacing.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:700&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/preloader.css">
+
+    <!-- fav icon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/fav-icon/favicon30f4.svg?v=3">
+</head>
+
+<body class="pt-magic-cursor">
+
+    <!-- preloader start -->
+    <div id="preloader">
+        <div id="ctn-preloader" class="ctn-preloader">
+            <div class="animation-preloader">
+                <div class="spinner-wrap">
+                    <div class="spinner"></div>
+                    <div class="txt-percent"><span id="preloader-percent">1</span>%</div>
+                </div>
+                <div class="txt-loading">
+                    <span data-text-preloader="F" class="letters-loading">F</span>
+                    <span data-text-preloader="A" class="letters-loading">A</span>
+                    <span data-text-preloader="I" class="letters-loading">I</span>
+                    <span data-text-preloader="Z" class="letters-loading">Z</span>
+                    <span data-text-preloader="I" class="letters-loading">I</span>
+                </div>
+            </div>
+            <div class="loader-section section-left"></div>
+            <div class="loader-section section-right"></div>
+        </div>
+    </div>
+    <!-- preloader end -->
+    <!-- magic cursor start -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- magic cursor end -->
+
+    <!-- pt-offcanvas-area-start -->
+    <div class="pt-offcanvas-area">
+        <div class="pt-offcanvas">
+            <div class="pt-offcanvas-top d-flex align-items-center justify-content-between">
+                <div class="pt-offcanvas-logo">
+                    <a href="index.html">
+                        <img src="assets/img/logo/main-logo-black.png" alt="Faizi Logo">
+                    </a>
+                </div>
+                <div class="pt-offcanvas-close-btn">
+                    <button type="button" aria-label="Close menu">
+                        <svg width="37" height="38" viewBox="0 0 37 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.19141 9.80762L27.5762 28.1924" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.19141 28.1924L27.5762 9.80761" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="pt-offcanvas-content d-none d-xl-block">
+                <h3 class="pt-offcanvas-title">Hello There!</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit,</p>
+            </div>
+            <div class="pt-offcanvas-menu d-xl-none">
+                <nav></nav>
+            </div>
+            <div class="pt-offcanvas-gallery d-none d-xl-block">
+                <div class="row gx-2">
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-01.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-02.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-03.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="pt-offcanvas-gallery-img">
+                            <img src="assets/img/gallery/gallery-04.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-offcanvas-contact">
+                <h3 class="pt-offcanvas-title sm">Information</h3>
+                <ul>
+                    <li><a href="tel:+42077001007">+ 4 20 7700 1007</a></li>
+                    <li><a href="mailto:hello@faizi.com">hello@faizi.com</a></li>
+                    <li><a href="#">Avenue de Roma 158b, Lisboa</a></li>
+                </ul>
+            </div>
+            <div class="pt-offcanvas-social">
+                <h3 class="pt-offcanvas-title sm">Follow Us</h3>
+                <ul>
+                    <li>
+                        <a href="#">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.25 1.5H4.75C2.95507 1.5 1.5 2.95507 1.5 4.75V11.25C1.5 13.0449 2.95507 14.5 4.75 14.5H11.25C13.0449 14.5 14.5 13.0449 14.5 11.25V4.75C14.5 2.95507 13.0449 1.5 11.25 1.5Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M10.6016 7.5907C10.6818 8.13166 10.5894 8.68414 10.3375 9.16955C10.0856 9.65497 9.68711 10.0486 9.19862 10.2945C8.71014 10.5404 8.15656 10.6259 7.61663 10.5391C7.0767 10.4522 6.57791 10.1972 6.19121 9.81055C5.80451 9.42385 5.54959 8.92506 5.46271 8.38513C5.37583 7.8452 5.46141 7.29163 5.70728 6.80314C5.95315 6.31465 6.34679 5.91613 6.83221 5.66425C7.31763 5.41238 7.87011 5.31998 8.41107 5.4002C8.96287 5.48202 9.47372 5.73915 9.86817 6.1336C10.2626 6.52804 10.5197 7.0389 10.6016 7.5907Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M11.5742 4.42578H11.5842" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M2.50589 12.7494C4.57662 16.336 9.16278 17.5648 12.7494 15.4941C14.2113 14.65 15.2816 13.388 15.8962 11.9461C16.7895 9.85066 16.7208 7.37526 15.4941 5.25063C14.2674 3.12599 12.1581 1.82872 9.89669 1.55462C8.34063 1.366 6.71259 1.66183 5.25063 2.50589C1.66403 4.57662 0.435172 9.16278 2.50589 12.7494Z"
+                                    stroke="currentColor" stroke-width="1.5" />
+                                <path
+                                    d="M12.7127 15.4292C12.7127 15.4292 12.0086 10.4867 10.5011 7.87559C8.99362 5.26451 5.28935 2.57155 5.28935 2.57155M5.68449 15.6124C6.79553 12.2606 12.34 8.54524 16.3975 9.43537M12.311 2.4082C11.1953 5.72344 5.75732 9.38453 1.71875 8.58915"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg width="18" height="11" viewBox="0 0 18 11" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M1 5.5715H6.33342C7.62867 5.5715 8.61917 6.56199 8.61917 7.85725C8.61917 9.15251 7.62867 10.143 6.33342 10.143H1.76192C1.30477 10.143 1 9.83823 1 9.38108V1.76192C1 1.30477 1.30477 1 1.76192 1H5.5715C6.86676 1 7.85725 1.99049 7.85725 3.28575C7.85725 4.58101 6.86676 5.5715 5.5715 5.5715H1Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"></path>
+                                <path
+                                    d="M10.9062 7.09454H17.0016C17.0016 5.41832 15.6301 4.04688 13.9539 4.04688C12.2777 4.04688 10.9062 5.41832 10.9062 7.09454ZM10.9062 7.09454C10.9062 8.77076 12.2777 10.1422 13.9539 10.1422H15.2492"
+                                    stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"
+                                    stroke-linecap="round" stroke-linejoin="round"></path>
+                                <path d="M16.1125 1.44434H11.668" stroke="currentColor" stroke-width="1.2"
+                                    stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg width="18" height="14" viewBox="0 0 18 14" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.75 13H5.25C3 13 1.5 11.5 1.5 9.25V4.75C1.5 2.5 3 1 5.25 1H12.75C15 1 16.5 2.5 16.5 4.75V9.25C16.5 11.5 15 13 12.75 13Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path
+                                    d="M8.70676 5.14837L10.8006 6.40465C11.5543 6.90716 11.5543 7.66093 10.8006 8.16344L8.70676 9.41972C7.86923 9.92224 7.19922 9.50348 7.19922 8.5822V6.06964C7.19922 4.98086 7.86923 4.64585 8.70676 5.14837Z"
+                                    fill="currentColor" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="pt-offcanvas-overlay"></div>
+    <!-- pt-offcanvas-area-end -->
+
+    <!-- header start -->
+    <header id="header-sticky" class="pt-ca-header-area pt-ma-header-area">
+        <div class="container-fluid custom_container">
+            <div class="row align-items-center">
+
+                <!-- logo -->
+                <div class="col-xl-2 col-6">
+                    <div class="pt-ca-header-logo">
+                        <a href="index.html">
+                            <img src="assets/img/logo/main-logo-black.png" alt="Faizi Logo">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- main menu -->
+                <div class="col-xl-8 d-none d-xl-block">
+                    <div class="pt-header-menu pt-header-menu-2">
+                        <ul class="d-flex align-items-center justify-content-center">
+                            <li class="common__border">
+                                <a href="#">
+                                    Home
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="index.html">
+                                            Creative Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-2.html">
+                                            Marketing Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-3.html">
+                                            Modern Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-4.html">
+                                            Digital Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-5.html">
+                                            Creative Studio
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-6.html">
+                                            Personal Portfolio
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="common__border">
+                                <a href="about-us.html">
+                                    About Us
+                                </a>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Services
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="service-one.html">
+                                            Service 01
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="service-two.html">
+                                            Service 02
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="service-details.html">
+                                            Service Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Pages
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu pt-sub-menu-2">
+                                    <li>
+                                        <a href="our-faq.html">
+                                            Our Faq
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="portfolio-two.html">
+                                            Portfolio Two
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="our-team.html">
+                                            Our Team
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="portfolio-three.html">
+                                            Portfolio Three
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="team-details.html">
+                                            Team details
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="portfolio-details.html">
+                                            Portfolio Details
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="portfolio-one.html">
+                                            Portfolio One
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="404-page.html">
+                                            404 Page
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Blog
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="blog-standard.html">
+                                            Blog Standard
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-sidebar.html">
+                                            Blog sidebar
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-details.html">
+                                            Blog Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="contact.html">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- nav btn -->
+                <div class="col-xl-2 col-6">
+                    <div class="pt-ca-header-btn text-end">
+                        <button type="button" class="pt-offcanvas-open-btn">
+                            <svg width="28" height="18" viewBox="0 0 28 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="4" cy="4" r="3.5" stroke="black" />
+                                <circle cx="4" cy="14" r="4" stroke="black" />
+                                <circle cx="24" cy="4" r="4" stroke="black" />
+                                <circle cx="24" cy="14" r="3.5" stroke="black" />
+                                <circle cx="14" cy="4" r="3.5" stroke="black" />
+                                <circle cx="14" cy="14" r="3.5" stroke="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header end -->
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <main>
+                <!-- 404 page start -->
+                <div class="pt-error-container">
+                    <div class="container">
+                        <div class="d-grid grid-col-12 gap-6 align-items-center justify-content-center">
+                            <div class="col-span-12">
+                                <div class="pt-number-wrapper d-flex align-items-center">
+                                    <div class="pt-error-big-number font-two">4</div>
+                                    <svg width="411" height="349" viewBox="0 0 411 349" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M94.2146 45.6055C146.247 45.6055 188.429 87.7872 188.429 139.82C188.429 191.853 146.247 234.035 94.2146 234.035C42.1817 234.035 0 191.853 0 139.82C0 87.7872 42.1817 45.6055 94.2146 45.6055Z"
+                                            fill="black" />
+                                        <path class="eye-white-left" fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M96.027 53.0625C145.94 53.0625 186.402 93.5242 186.402 143.437C186.402 193.35 145.94 233.812 96.027 233.812C46.1141 233.812 5.65234 193.35 5.65234 143.437C5.65234 93.5242 46.1141 53.0625 96.027 53.0625Z"
+                                            fill="white" stroke="black" stroke-width="0.5" stroke-miterlimit="2.6131" />
+                                        <g class="pupil" id="pupil-left">
+                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                d="M94.2144 123.443C103.26 123.443 110.597 130.775 110.597 139.826C110.597 148.871 103.266 156.208 94.2144 156.208C85.169 156.208 77.832 148.877 77.832 139.826C77.8377 130.775 85.169 123.443 94.2144 123.443Z"
+                                                fill="black" />
+                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                d="M87.3509 130.672C89.6137 130.672 91.4479 132.506 91.4479 134.769C91.4479 137.032 89.6137 138.866 87.3509 138.866C85.0881 138.866 83.2539 137.032 83.2539 134.769C83.2596 132.506 85.0881 130.672 87.3509 130.672Z"
+                                                fill="white" stroke="black" stroke-width="0.5"
+                                                stroke-miterlimit="2.6131" />
+                                        </g>
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M316.539 45.6055C264.506 45.6055 222.324 87.7872 222.324 139.82C222.324 191.853 264.506 234.035 316.539 234.035C368.572 234.035 410.753 191.853 410.753 139.82C410.753 87.7872 368.572 45.6055 316.539 45.6055Z"
+                                            fill="black" />
+                                        <path class="eye-white-right" fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M314.73 53.0625C264.817 53.0625 224.355 93.5242 224.355 143.437C224.355 193.35 264.817 233.812 314.73 233.812C364.643 233.812 405.105 193.35 405.105 143.437C405.105 93.5242 364.643 53.0625 314.73 53.0625Z"
+                                            fill="white" stroke="black" stroke-width="0.5" stroke-miterlimit="2.6131" />
+                                        <g class="pupil" id="pupil-right">
+                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                d="M316.539 123.443C307.493 123.443 300.156 130.775 300.156 139.826C300.156 148.871 307.488 156.208 316.539 156.208C325.59 156.208 332.921 148.877 332.921 139.826C332.915 130.775 325.584 123.443 316.539 123.443Z"
+                                                fill="black" />
+                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                d="M323.402 130.672C321.139 130.672 319.305 132.506 319.305 134.769C319.305 137.032 321.139 138.866 323.402 138.866C325.665 138.866 327.499 137.032 327.499 134.769C327.493 132.506 325.659 130.672 323.402 130.672Z"
+                                                fill="white" stroke="black" stroke-width="0.5"
+                                                stroke-miterlimit="2.6131" />
+                                        </g>
+                                        <path class="eyebrow" id="eyebrow-left" fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M110.972 8.38344C112.343 13.3604 91.7039 8.13773 65.1161 15.469C38.5282 22.7945 15.9574 39.4912 14.7003 34.9199C13.2032 29.4857 33.1341 9.24056 57.322 2.60074C81.2813 -3.97622 109.601 3.40643 110.972 8.38344Z"
+                                            fill="black" />
+                                        <path class="eyebrow" id="eyebrow-right" fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M300.283 8.38344C298.912 13.3604 319.551 8.13773 346.139 15.469C372.727 22.7945 395.298 39.4912 396.555 34.9199C398.052 29.4857 378.121 9.24056 353.933 2.60074C329.974 -3.97622 301.655 3.40643 300.283 8.38344Z"
+                                            fill="black" />
+                                        <path class="mouth" fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M289.805 321.683C292.296 326.66 254.788 321.438 206.481 328.769C158.174 336.094 117.152 352.791 114.867 348.22C112.147 342.786 148.363 322.54 192.316 315.901C235.857 309.324 287.313 316.706 289.805 321.683Z"
+                                            fill="black" />
+                                    </svg>
+                                    <div class="pt-error-big-number font-two">4</div>
+                                </div>
+                                <h1 class="pt-error-message">Page (not) found</h1>
+                                <p class="pt-error-description text-center mb-30">Sorry, we couldn't find your page.</p>
+                                <div class="pt-ma-about-btn w-100 d-flex align-items-center justify-content-center">
+                                    <a href="index.html" class="pt_common_btn button__stroke" data-block="button">
+                                        <span class="button__flair"></span>
+                                        <span class="button__label d-flex align-items-center gap-1">
+                                            Back to home
+                                            <img class="pt-spin-icon" src="assets/img/icon/sparkle.svg" alt="">
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- 404 page end -->
+            </main>
+        </div>
+    </div>
+
+
+
+    <!-- script link -->
+    <script src="assets/js/vendor/jquery.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slider-active.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/ScrollSmoother.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/purecounter.js"></script>
+    <script src="assets/js/pace.min.js"></script>
+    <script src="assets/js/preloader.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+
+</html>

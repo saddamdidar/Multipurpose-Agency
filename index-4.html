@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizi – Creative Agency And Personal Portfolio</title>
+
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!-- plugin css -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="assets/css/spacing.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:700&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/preloader.css">
+
+    <!-- fav icon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/fav-icon/favicon30f4.svg?v=3">
+</head>
+
+<body class="pt-magic-cursor">
+
+    <!-- preloader start -->
+    <div id="preloader">
+        <div id="ctn-preloader" class="ctn-preloader">
+            <div class="animation-preloader">
+                <div class="spinner-wrap">
+                    <div class="spinner"></div>
+                    <div class="txt-percent"><span id="preloader-percent">1</span>%</div>
+                </div>
+                <div class="txt-loading">
+                    <span data-text-preloader="F" class="letters-loading">F</span>
+                    <span data-text-preloader="A" class="letters-loading">A</span>
+                    <span data-text-preloader="I" class="letters-loading">I</span>
+                    <span data-text-preloader="Z" class="letters-loading">Z</span>
+                    <span data-text-preloader="I" class="letters-loading">I</span>
+                </div>
+            </div>
+            <div class="loader-section section-left"></div>
+            <div class="loader-section section-right"></div>
+        </div>
+    </div>
+    <!-- preloader end -->
+    <!-- magic cursor start -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- magic cursor end -->
+
+    <!-- search form start -->
+    <div class="pt-finder-overlay"></div>
+    <div class="pt-finder" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+        <div class="container">
+            <div class="pt-finder__top">
+                <a href="index.html" class="pt-finder__logo">
+                    <img src="assets/img/logo/main-logo-black.png" alt="Faizi Logo">
+                </a>
+                <button type="button" class="pt-finder__close" aria-label="Close search">
+                    <svg width="18" height="18" viewBox="0 0 32 32" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 8L24 24M24 8L8 24" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <h3 class="pt-finder__title">Find what <span>inspires</span> you</h3>
+            <form action="#" class="pt-finder__form">
+                <span class="pt-finder__icon">
+                    <svg width="22" height="22" viewBox="0 0 20 20" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M18.7508 18.5233L13.5538 13.392M13.5538 13.392C14.9604 12.0032 15.7506 10.1196 15.7506 8.15551C15.7506 6.19144 14.9604 4.30782 13.5538 2.91902C12.1472 1.53022 10.2395 0.75 8.25028 0.75C6.26108 0.75 4.35336 1.53022 2.94678 2.91902C1.54021 4.30782 0.75 6.19144 0.75 8.15551C0.75 10.1196 1.54021 12.0032 2.94678 13.392C4.35336 14.7808 6.26108 15.561 8.25028 15.561C10.2395 15.561 12.1472 14.7808 13.5538 13.392Z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </span>
+                <input type="search" placeholder="Search projects, services, articles..." aria-label="Search"
+                    data-words="branding projects|web design|UI/UX case studies|creative services|latest articles"
+                    required>
+                <span class="pt-finder__enter">Enter &#8629;</span>
+                <button class="pt-finder__submit" type="submit" aria-label="Search">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </form>
+            <div class="pt-finder__foot">
+                <div class="pt-finder__tags">
+                    <span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 17L9 11L13 15L21 7M21 7H15M21 7V13" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Trending:
+                    </span>
+                    <a href="#" style="--i:0">Branding <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                    <a href="#" style="--i:1">Web Design <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                    <a href="#" style="--i:2">UI/UX <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                    <a href="#" style="--i:3">Portfolio <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                    <a href="#" style="--i:4">Motion <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+                </div>
+                <div class="pt-finder__hint"><kbd>Esc</kbd>to close</div>
+            </div>
+        </div>
+    </div>
+    <!-- search form end -->
+
+    <!-- pt-offcanvas-area-start -->
+    <div class="pt-offcanvas-2-area">
+        <div class="pt-offcanvas-2-bg"></div>
+        <div class="pt-offcanvas-2-wrapper">
+            <div class="pt-offcanvas-2-left">
+                <div class="pt-offcanvas-2-top d-flex justify-content-between align-items-center">
+                    <a href="index.html">
+                        <img src="assets/img/logo/main-logo-black.png" alt="Faizi Logo">
+                    </a>
+                    <button type="button" class="pt-offcanvas-2-close-btn" aria-label="Close menu">
+                        <svg width="37" height="38" viewBox="0 0 37 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.19141 9.80762L27.5762 28.1924" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M9.19141 28.1924L27.5762 9.80761" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="pt-offcanvas-menu counter-row">
+                    <nav>
+                        <ul class="d-flex align-items-center justify-content-center">
+                            <li class="common__border">
+                                <a href="#">
+                                    Home
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="index.html">
+                                            Creative Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-2.html">
+                                            Marketing Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-3.html">
+                                            Modern Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-4.html">
+                                            Digital Agency
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-5.html">
+                                            Creative Studio
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="index-6.html">
+                                            Personal Portfolio
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="common__border">
+                                <a href="about-us.html">
+                                    About Us
+                                </a>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Services
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="service-one.html">
+                                            Service 01
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="service-two.html">
+                                            Service 02
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="service-details.html">
+                                            Service Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Pages
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu pt-sub-menu-2">
+                                    <li>
+                                        <a href="our-faq.html">
+                                            Our Faq
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="portfolio-two.html">
+                                            Portfolio Two
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="our-team.html">
+                                            Our Team
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="portfolio-three.html">
+                                            Portfolio Three
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="team-details.html">
+                                            Team details
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="portfolio-details.html">
+                                            Portfolio Details
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="portfolio-one.html">
+                                            Portfolio One
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="404-page.html">
+                                            404 Page
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="#">
+                                    Blog
+                                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.75 0.75L4.75 4.72922L8.75 0.75" stroke="currentColor"
+                                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <ul class="pt-sub-menu">
+                                    <li>
+                                        <a href="blog-standard.html">
+                                            Blog Standard
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-sidebar.html">
+                                            Blog sidebar
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="blog-details.html">
+                                            Blog Details
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="common__border">
+                                <a href="contact.html">
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="pt-offcanvas-contact">
+                    <h3 class="pt-offcanvas-title sm">Information</h3>
+                    <ul>
+                        <li><a href="tel:+42077001007">+ 4 20 7700 1007</a></li>
+                        <li><a href="mailto:hello@faizi.com">hello@faizi.com</a></li>
+                        <li><a href="#">Avenue de Roma 158b, Lisboa</a></li>
+                    </ul>
+                </div>
+                <div class="pt-offcanvas-social">
+                    <h3 class="pt-offcanvas-title sm">Follow Us</h3>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M11.25 1.5H4.75C2.95507 1.5 1.5 2.95507 1.5 4.75V11.25C1.5 13.0449 2.95507 14.5 4.75 14.5H11.25C13.0449 14.5 14.5 13.0449 14.5 11.25V4.75C14.5 2.95507 13.0449 1.5 11.25 1.5Z"
+                                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path
+                                        d="M10.6016 7.5907C10.6818 8.13166 10.5894 8.68414 10.3375 9.16955C10.0856 9.65497 9.68711 10.0486 9.19862 10.2945C8.71014 10.5404 8.15656 10.6259 7.61663 10.5391C7.0767 10.4522 6.57791 10.1972 6.19121 9.81055C5.80451 9.42385 5.54959 8.92506 5.46271 8.38513C5.37583 7.8452 5.46141 7.29163 5.70728 6.80314C5.95315 6.31465 6.34679 5.91613 6.83221 5.66425C7.31763 5.41238 7.87011 5.31998 8.41107 5.4002C8.96287 5.48202 9.47372 5.73915 9.86817 6.1336C10.2626 6.52804 10.5197 7.0389 10.6016 7.5907Z"
+                                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path d="M11.5742 4.42578H11.5842" stroke="currentColor" stroke-width="1.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M2.50589 12.7494C4.57662 16.336 9.16278 17.5648 12.7494 15.4941C14.2113 14.65 15.2816 13.388 15.8962 11.9461C16.7895 9.85066 16.7208 7.37526 15.4941 5.25063C14.2674 3.12599 12.1581 1.82872 9.89669 1.55462C8.34063 1.366 6.71259 1.66183 5.25063 2.50589C1.66403 4.57662 0.435172 9.16278 2.50589 12.7494Z"
+                                        stroke="currentColor" stroke-width="1.5" />
+                                    <path
+                                        d="M12.7127 15.4292C12.7127 15.4292 12.0086 10.4867 10.5011 7.87559C8.99362 5.26451 5.28935 2.57155 5.28935 2.57155M5.68449 15.6124C6.79553 12.2606 12.34 8.54524 16.3975 9.43537M12.311 2.4082C11.1953 5.72344 5.75732 9.38453 1.71875 8.58915"
+                                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg width="18" height="11" viewBox="0 0 18 11" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1 5.5715H6.33342C7.62867 5.5715 8.61917 6.56199 8.61917 7.85725C8.61917 9.15251 7.62867 10.143 6.33342 10.143H1.76192C1.30477 10.143 1 9.83823 1 9.38108V1.76192C1 1.30477 1.30477 1 1.76192 1H5.5715C6.86676 1 7.85725 1.99049 7.85725 3.28575C7.85725 4.58101 6.86676 5.5715 5.5715 5.5715H1Z"
+                                        stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"></path>
+                                    <path
+                                        d="M10.9062 7.09454H17.0016C17.0016 5.41832 15.6301 4.04688 13.9539 4.04688C12.2777 4.04688 10.9062 5.41832 10.9062 7.09454ZM10.9062 7.09454C10.9062 8.77076 12.2777 10.1422 13.9539 10.1422H15.2492"
+                                        stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"
+                                        stroke-linecap="round" stroke-linejoin="round"></path>
+                                    <path d="M16.1125 1.44434H11.668" stroke="currentColor" stroke-width="1.2"
+                                        stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg width="18" height="14" viewBox="0 0 18 14" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M12.75 13H5.25C3 13 1.5 11.5 1.5 9.25V4.75C1.5 2.5 3 1 5.25 1H12.75C15 1 16.5 2.5 16.5 4.75V9.25C16.5 11.5 15 13 12.75 13Z"
+                                        stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                    <path
+                                        d="M8.70676 5.14837L10.8006 6.40465C11.5543 6.90716 11.5543 7.66093 10.8006 8.16344L8.70676 9.41972C7.86923 9.92224 7.19922 9.50348 7.19922 8.5822V6.06964C7.19922 4.98086 7.86923 4.64585 8.70676 5.14837Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- pt-offcanvas-area-end -->
+
+    <!-- header start -->
+    <header id="header-sticky" class="pt-ca-header-area pt-da-header-area pt-ma-header-area">
+        <div class="container-fluid custom_container">
+            <div class="row align-items-center">
+
+                <!-- logo -->
+                <div class="col-xl-6 col-6">
+                    <div class="pt-ca-header-logo">
+                        <a href="index.html">
+                            <img src="assets/img/logo/main-logo-black.png" alt="Faizi Logo">
+                        </a>
+                    </div>
+                </div>
+
+
+                <!-- nav btn -->
+                <div class="col-xl-6 col-6">
+                    <div class="pt-ca-header-btn pt-header-btn-group">
+                        <button type="button" class="pt-header-search-btn pt-search-click" aria-label="Open search">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M18.7508 18.5233L13.5538 13.392M13.5538 13.392C14.9604 12.0032 15.7506 10.1196 15.7506 8.15551C15.7506 6.19144 14.9604 4.30782 13.5538 2.91902C12.1472 1.53022 10.2395 0.75 8.25028 0.75C6.26108 0.75 4.35336 1.53022 2.94678 2.91902C1.54021 4.30782 0.75 6.19144 0.75 8.15551C0.75 10.1196 1.54021 12.0032 2.94678 13.392C4.35336 14.7808 6.26108 15.561 8.25028 15.561C10.2395 15.561 12.1472 14.7808 13.5538 13.392Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        <button type="button" class="pt-offcanvas-open-btn">
+                            <svg width="28" height="18" viewBox="0 0 28 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="4" cy="4" r="3.5" stroke="black" />
+                                <circle cx="4" cy="14" r="4" stroke="black" />
+                                <circle cx="24" cy="4" r="4" stroke="black" />
+                                <circle cx="24" cy="14" r="3.5" stroke="black" />
+                                <circle cx="14" cy="4" r="3.5" stroke="black" />
+                                <circle cx="14" cy="14" r="3.5" stroke="black" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header end -->
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+
+
+            <main>
+
+                <!-- hero start -->
+                <section class="pt-ca-hero-area  pt-da-hero-area before_none pt-lavender-bg pb-0">
+                    <div class="container custom_container">
+                        <div class="row">
+                            <div class="pt-da-hero-top-content mb-125">
+                                <h1 class="pt-da-hero-title font-five p-relative bounce-text-anim">
+                                    faizi agency
+                                    <svg class="pt-da-hero-lines" width="1920" height="63" viewBox="0 0 1920 63"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="1920" height="2" transform="matrix(1 0 0 -1 0 63)"
+                                            fill="#C8C2CF" />
+                                        <rect width="1920" height="4" transform="matrix(1 0 0 -1 0 53)"
+                                            fill="#C8C2CF" />
+                                        <rect width="1920" height="6" transform="matrix(1 0 0 -1 0 41)"
+                                            fill="#C8C2CF" />
+                                        <rect width="1920" height="9" transform="matrix(1 0 0 -1 0 27)"
+                                            fill="#C8C2CF" />
+                                        <rect width="1920" height="10" transform="matrix(1 0 0 -1 0 10)"
+                                            fill="#C8C2CF" />
+                                    </svg>
+                                </h1>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container">
+                        <div class="pt-da-hero-bottom-content">
+                            <div class="row">
+                                <div class="col-xl-8 col-lg-8 col-md-7 col-12">
+                                    <div class="pt-da-hero-left-info">
+                                        <p class="pt-da-hero-desc mb-65 text-anim">
+                                            We create digital experience, products <br> and services with purpose. For
+                                            the <br>
+                                            moment. For whatever comes
+                                        </p>
+                                        <div class="pt-da-hero-action-wrap d-flex align-items-center row">
+
+                                            <div class="pt-showcase-3-view-all-btn pt-da-hero-btn-circle d-flex flex-column align-items-center justify-content-center col-xl-2 col-lg-3 col-md-3 pt_fade_anim"
+                                                data-delay=".5" data-fade-from="top" data-ease="bounce">
+                                                <a href="portfolio-one.html" target="_blank"
+                                                    class="pt_common_btn button__stroke" data-block="button">
+                                                    <span class="button__flair"></span>
+                                                    <span
+                                                        class="button__label d-flex align-items-center gap-2 flex-column">View
+                                                        all
+                                                        <br>
+                                                        projects
+                                                        <svg class="d-block" width="16" height="17" viewBox="0 0 16 17"
+                                                            fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <path
+                                                                d="M15.7767 7.45005C15.9198 7.60217 16 7.80764 16 8.02177C16 8.2359 15.9198 8.44137 15.7767 8.59351L8.92138 15.8154C8.77516 15.9627 8.58094 16.0453 8.37867 16.0461C8.27759 16.0456 8.17746 16.0253 8.08351 15.9859C7.94489 15.9246 7.8266 15.8213 7.74358 15.6892C7.66056 15.5571 7.61651 15.4021 7.61698 15.2437V8.82421H0.761697C0.559684 8.82421 0.365942 8.73968 0.223096 8.58918C0.0802502 8.43869 0 8.2346 0 8.02177C0 7.80896 0.0802502 7.60485 0.223096 7.45437C0.365942 7.30388 0.559684 7.21935 0.761697 7.21935H7.61698V0.79985C7.61651 0.64143 7.66056 0.486407 7.74358 0.354318C7.8266 0.222228 7.94489 0.118984 8.08351 0.0575969C8.2242 -0.000214525 8.37756 -0.0148812 8.52585 0.0152958C8.67412 0.0454711 8.81125 0.119257 8.92138 0.228116L15.7767 7.45005Z"
+                                                                fill="currentColor" />
+                                                        </svg>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                            <div class="pt-da-hero-tags col-xl-4 col-lg-6 col-md-6">
+                                                <a href="portfolio-details.html"
+                                                    class="pt-da-hero-tag-item font-two pt_fade_anim"
+                                                    data-delay=".3">BRANDING</a>
+                                                <a href="portfolio-details.html"
+                                                    class="pt-da-hero-tag-item font-two pt_fade_anim"
+                                                    data-delay=".4">MOTION DESIGN</a>
+                                                <a href="portfolio-details.html"
+                                                    class="pt-da-hero-tag-item font-two pt_fade_anim"
+                                                    data-delay=".5">ART DIRECTION</a>
+                                                <a href="portfolio-details.html"
+                                                    class="pt-da-hero-tag-item font-two pt_fade_anim"
+                                                    data-delay=".6">HTML</a>
+                                                <a href="portfolio-details.html"
+                                                    class="pt-da-hero-tag-item font-two pt_fade_anim"
+                                                    data-delay=".7">WEB DESIGN</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-xl-4 col-lg-4 col-md-5 col-12">
+                                    <div class="pt-da-hero-img">
+                                        <img data-pt-parallax src="assets/img/hero/home-04-hero/hero-01.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- big img -->
+                    <div class="pt-hero-3-big-img pt-da-hero-big-img"
+                        data-background="assets/img/big-img/big-img-02.jpg" data-speed="0.40">
+                    </div>
+                </section>
+                <!-- hero end -->
+
+
+                <!-- about start -->
+                <div class="pt-da-about-area pt-160 pb-200 pt-gray-bg-6">
+                    <div class="container">
+                        <div class="pt-section-title-wrapper d-flex align-items-start mb-105">
+
+                            <h2 class="pt-section-title font-five pt-text-transform-inherit fns-70 fnw-500">
+                                <span class="p-relative ml-10 font-one">
+                                    The studio
+                                </span>
+                                Faizi is a creative studio for <br>
+                                branding & web design – for strong brands <br>
+                                that want to make a clear statement.
+                            </h2>
+                        </div>
+                        <div class="d-grid grid-cols-12 gap-6">
+                            <div class="col-span-3 lg-span-4 md-span-6 xs-span-12">
+                                <div class="pt-da-about-img" data-background="assets/img/about/about-01.jpg"
+                                    data-speed="0.40">
+                                </div>
+                            </div>
+                            <div class="col-span-3 lg-span-4 md-span-6 xs-span-12 col-start-5">
+                                <div class="pt-da-about-text d-flex flex-column h-100 justify-content-between">
+                                    <p class="text-anim">
+                                        Behind every brand lies an idea. An attitude.
+                                        A story. Our task is to make all of that visible
+                                        with clarity, substance, and an eye for what
+                                        truly matters. We develop designs that <br>
+                                        not only look good but also convey
+                                        something: trust, presence, personality.
+                                    </p>
+                                    <div class="pt-ma-about-btn pt_fade_anim" data-delay=".5" data-fade-from="top"
+                                        data-ease="bounce">
+                                        <a href="about-us.html" target="_blank" class="pt_common_btn button__stroke"
+                                            data-block="button">
+                                            <span class="button__flair"></span>
+                                            <span class="button__label d-flex align-items-center gap-1">
+                                                Learn more about us
+                                                <img class="pt-spin-icon" src="assets/img/icon/sparkle.svg" alt="">
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-span-4 lg-span-4 md-span-6 xs-span-12 col-start-9">
+                                <div class="pt-da-about-text">
+                                    <p class="pr-55 text-anim">
+                                        Whether it's brand identity, web design, or positioning
+                                        we create presentations that are unique and stand
+                                        the test of time. Technically precise. Visually
+                                        minimalist. And so clear in design that it feels natural.
+                                        This is how your brand becomes not just visible <br>
+                                        but truly distinctive.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- about end -->
+
+                <!-- brand start -->
+                <section class="pt-ma-brand-area pt-0  border__none pb-250 pt-gray-bg-6">
+                    <div class="container">
+                        <div class="pt_da_brand_title mb-50 ">
+                            <h3 class="font-five fnw-500 fns-24">(Trusted By)</h3>
+                        </div>
+                    </div>
+                    <div class="swiper pt-brand-active">
+                        <div class="swiper-wrapper pt-slide-transtion pt-ma-brand-logos">
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_02.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_03.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_04.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_05.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_06.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_07.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_08.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_02.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_03.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_04.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_05.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_06.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_07.png" alt="Logo">
+                                </div>
+                            </div>
+                            <div class="swiper-slide pt-brand-slide-element">
+                                <div class="pt-ma-brand-logo-item">
+                                    <img src="assets/img/brand/brands_08.png" alt="Logo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- brand end -->
+
+                <!-- project start -->
+                <section class="pt-da-project-area pb-200 pt-gray-bg-6">
+                    <div class="container-fluid max-w-1855">
+                        <div class="d-grid grid-cols-12 gap-34">
+                            <div class="col-span-8 lg-span-12 md-span-12 xs-span-12">
+                                <div class="pt-da-project-item pt_fade_anim" data-delay=".3">
+                                    <div class="pt-da-project-thumb-box p-relative">
+                                        <div class="pt-da-project-badges-wrap p-absolute bounce_animation">
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">Branding</span>
+                                                <span class="pt-da-project-badge bounce__anim">Advertising campaign</span>
+                                            </div>
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">2026</span>
+                                                <span class="pt-da-project-badge bounce__anim">Key visuals</span>
+                                                <span class="pt-da-project-badge bounce__anim">Video</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-project-img">
+                                            <div class="ripple-image" data-pt-parallax>
+                                                <img src="assets/img/project/project-01.jpg"
+                                                    alt="Serrats Preserves" class="pt-da-project-img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-da-project-info mt-30">
+                                        <div class="row align-items-start">
+                                            <div class="col-lg-5 col-md-12 mb-3 mb-lg-0">
+                                                <h3 class="pt-da-project-title">
+                                                    <a href="portfolio-one.html"
+                                                        class="font-five fnw-500 fns-24 common__border">
+                                                        Serrats preserves
+                                                    </a>
+                                                </h3>
+                                            </div>
+
+                                            <div class="col-lg-7 col-md-12">
+                                                <p class="pt-da-project-desc text-anim">
+                                                    At Faizi Studio, we’re not just a design team — we’re your creative
+                                                    <br>
+                                                    partners. We help brands grow with smart, consistent
+                                                </p>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-span-4 lg-span-6 md-span-6 xs-span-12">
+                                <div class="pt-da-project-item pt_fade_anim" data-delay=".4">
+                                    <div class="pt-da-project-thumb-box p-relative">
+                                        <div class="pt-da-project-badges-wrap p-absolute bounce_animation">
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">Branding</span>
+                                                <span class="pt-da-project-badge bounce__anim">Advertising campaign</span>
+                                            </div>
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">2026</span>
+                                                <span class="pt-da-project-badge bounce__anim">Key visuals</span>
+                                                <span class="pt-da-project-badge bounce__anim">Video</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-project-img">
+                                            <div class="ripple-image" data-pt-parallax>
+                                                <img src="assets/img/project/project-02.jpg"
+                                                    alt="Serrats Preserves" class="pt-da-project-img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-da-project-info mt-30">
+                                        <div class="d-flex align-items-start flex-column">
+                                            <h3 class="pt-da-project-title mb-12">
+                                                <a href="portfolio-one.html"
+                                                    class="font-five fnw-500 fns-24 common__border">
+                                                    Icoben
+                                                </a>
+                                            </h3>
+                                            <p class="pt-da-project-desc text-anim">
+                                                Transforming a functional brand into an aspirational <br>
+                                                benchmark in the kitchen sector
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-span-4 lg-span-6 md-span-6 xs-span-12">
+                                <div class="pt-da-project-item pt_fade_anim" data-delay=".3">
+                                    <div class="pt-da-project-thumb-box p-relative">
+                                        <div class="pt-da-project-badges-wrap p-absolute bounce_animation">
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">Branding</span>
+                                                <span class="pt-da-project-badge bounce__anim">Advertising campaign</span>
+                                            </div>
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">2026</span>
+                                                <span class="pt-da-project-badge bounce__anim">Key visuals</span>
+                                                <span class="pt-da-project-badge bounce__anim">Video</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-project-img">
+                                            <div class="ripple-image" data-pt-parallax>
+                                                <img src="assets/img/project/project-03.jpg"
+                                                    alt="Serrats Preserves" class="pt-da-project-img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-da-project-info mt-30">
+                                        <div class="d-flex align-items-start flex-column">
+                                            <h3 class="pt-da-project-title mb-12">
+                                                <a href="portfolio-one.html"
+                                                    class="font-five fnw-500 fns-24 common__border">
+                                                    Athletic Club
+                                                </a>
+                                            </h3>
+                                            <p class="pt-da-project-desc text-anim">
+                                                Renewal of Athletic Club's digital ecosystem, a strategy <br>
+                                                to reconnect with the fans
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-span-4 lg-span-6 md-span-6 xs-span-12">
+                                <div class="pt-da-project-item pt_fade_anim" data-delay=".4">
+                                    <div class="pt-da-project-thumb-box p-relative">
+                                        <div class="pt-da-project-badges-wrap p-absolute bounce_animation">
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">Branding</span>
+                                                <span class="pt-da-project-badge bounce__anim">Advertising campaign</span>
+                                            </div>
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">2026</span>
+                                                <span class="pt-da-project-badge bounce__anim">Key visuals</span>
+                                                <span class="pt-da-project-badge bounce__anim">Video</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-project-img">
+                                            <div class="ripple-image" data-pt-parallax>
+                                                <img src="assets/img/project/project-04.jpg"
+                                                    alt="Serrats Preserves" class="pt-da-project-img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-da-project-info mt-30">
+                                        <div class="d-flex align-items-start flex-column">
+                                            <h3 class="pt-da-project-title mb-12">
+                                                <a href="portfolio-one.html"
+                                                    class="font-five fnw-500 fns-24 common__border">
+                                                    Greenbox
+                                                </a>
+                                            </h3>
+                                            <p class="pt-da-project-desc text-anim">
+                                                Transforming a functional brand into an aspirational <br>
+                                                benchmark in the kitchen sector
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-span-4 lg-span-6 md-span-6 xs-span-12">
+                                <div class="pt-da-project-item pt_fade_anim" data-delay=".5">
+                                    <div class="pt-da-project-thumb-box p-relative">
+                                        <div class="pt-da-project-badges-wrap p-absolute bounce_animation">
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">Branding</span>
+                                                <span class="pt-da-project-badge bounce__anim">Advertising campaign</span>
+                                            </div>
+                                            <div class="pt-da-project-badge-row">
+                                                <span class="pt-da-project-badge bounce__anim">2026</span>
+                                                <span class="pt-da-project-badge bounce__anim">Key visuals</span>
+                                                <span class="pt-da-project-badge bounce__anim">Video</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-project-img">
+                                            <div class="ripple-image" data-pt-parallax>
+                                                <img src="assets/img/project/project-05.jpg"
+                                                    alt="Serrats Preserves" class="pt-da-project-img">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-da-project-info mt-30">
+                                        <div class="d-flex align-items-start flex-column">
+                                            <h3 class="pt-da-project-title mb-12">
+                                                <a href="portfolio-one.html"
+                                                    class="font-five fnw-500 fns-24 common__border">
+                                                    Arizon architecture
+                                                </a>
+                                            </h3>
+                                            <p class="pt-da-project-desc text-anim">
+                                                Transforming a functional brand into an aspirational <br>
+                                                benchmark in the kitchen sector
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+                <!-- project end -->
+
+                <!-- why-choose start -->
+                <div class="pt-da-why-choose-us-area pt-gray-bg-6 pb-160">
+                    <div class="container">
+                        <div class="pt-da-why-choose-us-top-content mb-120">
+                            <div class="d-grid grid-cols-12">
+                                <div class="col-span-2 xs-span-12">
+                                    <div class="pt__badge__section d-flex align-items-center justify-content-between mt-12 pt_fade_anim"
+                                        data-delay=".3">
+                                        <span class="p-relative ml-10">
+                                            Why with us
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="col-span-10 xs-span-12">
+                                    <div class="pt-section-title-wrapper d-flex align-items-start">
+
+                                        <h2 class="pt-section-title font-five pt-text-transform-inherit fns-70 fnw-500">
+                                            <span class="ml-110">We are result driven, customer</span>
+                                            oriented digital media agency with
+                                            years of combined experience.
+                                        </h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-grid grid-cols-12">
+                            <div
+                                class="col-span-6 col-start-7 lg-col-start-1 lg-span-12 md-col-start-1 md-span-12 xs-span-12">
+                                <div class="pt-da-why-choose-us-bottom-content">
+                                    <div class="pt-da-why-choose-us-bottom-content-item mb-80 pt_fade_anim"
+                                        data-delay=".3">
+                                        <h3 class="pt-da-why-choose-us-bottom-title font-five mb-25">
+                                            We drive positive change.
+                                        </h3>
+                                        <p class="pt-da-why-choose-us-bottom-text text-anim">
+                                            We are excited for our work and how it positively
+                                            impacts clients. With over 12 years of experience
+                                            we have been constantly providing excellent <br>
+                                            web solutions services.
+                                        </p>
+                                    </div>
+                                    <div class="pt-da-why-choose-us-bottom-content-item pt_fade_anim" data-delay=".4">
+                                        <h3 class="pt-da-why-choose-us-bottom-title font-five mb-25">
+                                            We are rational together.
+                                        </h3>
+                                        <p class="pt-da-why-choose-us-bottom-text text-anim">
+                                            We are excited for our work and how it positively
+                                            impacts clients. With over 12 years of experience
+                                            we have been constantly providing excellent <br>
+                                            web solutions services.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- why-choose end -->
+
+                <!-- service start -->
+                <div class="pt-da-service-area pt-160 pb-160 pt-lavender-bg">
+                    <div class="container">
+                        <div class="pt__badge__section d-flex align-items-center justify-content-between mt-12 mb-60 pt_fade_anim"
+                            data-delay=".3">
+                            <span class="p-relative ml-10 ">
+                                Service we provide
+                            </span>
+                            <a href="#" class=" common__border">
+                                See all services
+                                <svg class="pt-spin-icon" width="12" height="12" viewBox="0 0 12 12"
+                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M6.09668 12H5.90332C5.90332 10.4229 5.31348 9.04395 4.13477 7.86523C2.95605 6.68652 1.57812 6.09668 0 6.09668V5.90332C1.57812 5.90332 2.95605 5.31348 4.13477 4.13184C5.31348 2.9502 5.90332 1.57227 5.90332 0H6.09668C6.09668 1.57715 6.68652 2.95605 7.86523 4.13477C9.04395 5.31348 10.4219 5.90332 12 5.90332V6.09668C10.4229 6.09668 9.04395 6.68652 7.86523 7.86523C6.68652 9.04395 6.09668 10.4219 6.09668 12Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="pt-da-service-top-border mb-60"></div>
+
+                    <div class="pt-da-services" data-pt-scroll-stack>
+                        <div class="container">
+                            <div class="d-grid grid-cols-12 gap-4">
+
+                                <div class="col-span-4 lg-span-4 md-span-4 xs-span-12">
+                                    <div class="pt-da-service-nav" data-pt-tab-group="service-tabs">
+
+                                        <div class="pt-da-service-item" data-pt-tab="strategy" role="button"
+                                            tabindex="0">
+                                            <span class="pt-da-service-num">01</span>
+                                            <div class="pt-da-service-title">strategy</div>
+                                        </div>
+
+                                        <div class="pt-da-service-item pt-tab-active" data-pt-tab="identity"
+                                            role="button" tabindex="0">
+                                            <span class="pt-da-service-num">02</span>
+                                            <div class="pt-da-service-title">identity</div>
+                                        </div>
+
+                                        <div class="pt-da-service-item" data-pt-tab="experience" role="button"
+                                            tabindex="0">
+                                            <span class="pt-da-service-num">03</span>
+                                            <div class="pt-da-service-title">experience</div>
+                                        </div>
+
+                                        <div class="pt-da-service-item" data-pt-tab="technology" role="button"
+                                            tabindex="0">
+                                            <span class="pt-da-service-num">04</span>
+                                            <div class="pt-da-service-title">technology</div>
+                                        </div>
+
+                                        <div class="pt-da-service-item" data-pt-tab="activation" role="button"
+                                            tabindex="0">
+                                            <span class="pt-da-service-num">05</span>
+                                            <div class="pt-da-service-title">activation</div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-span-6 lg-span-7 md-span-8 xs-span-12 col-start-7 lg-col-start-6">
+                                    <div class="pt-da-service-panels" data-pt-tab-panels="service-tabs">
+
+                                        <div class="pt-da-service-panel" data-pt-tab-panel="strategy">
+                                            <div class="d-grid grid-cols-12 gap-34 align-items-start">
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-sublist">
+                                                        <ul>
+                                                            <li>Brand strategy</li>
+                                                            <li>Positioning workshop</li>
+                                                            <li>Audience research</li>
+                                                            <li>Brand architecture</li>
+                                                            <li>Messaging framework</li>
+                                                            <li>Creative direction</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-thumb">
+                                                        <img src="assets/img/services/home-02-service/service-01.jpg"
+                                                            alt="Strategy service image" class="pt-da-service-img">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-service-panel pt-tab-active" data-pt-tab-panel="identity">
+                                            <div class="d-grid grid-cols-12 gap-34 align-items-start">
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-sublist">
+                                                        <ul>
+                                                            <li>Mobile app design</li>
+                                                            <li>UI/UX design</li>
+                                                            <li>Research and advisory</li>
+                                                            <li>Competitive analysis</li>
+                                                            <li>Design system</li>
+                                                            <li>3D illustrations</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-thumb">
+                                                        <img src="assets/img/services/home-04-service/service-01.jpg"
+                                                            alt="Identity service image" class="pt-da-service-img">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-service-panel" data-pt-tab-panel="experience">
+                                            <div class="d-grid grid-cols-12 gap-34 align-items-start">
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-sublist">
+                                                        <ul>
+                                                            <li>Prototype design</li>
+                                                            <li>Interaction flow</li>
+                                                            <li>Wireframing</li>
+                                                            <li>Motion study</li>
+                                                            <li>Usability testing</li>
+                                                            <li>Experience mapping</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-thumb">
+                                                        <img src="assets/img/services/home-02-service/service-02.jpg"
+                                                            alt="Experience service image" class="pt-da-service-img">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-service-panel" data-pt-tab-panel="technology">
+                                            <div class="d-grid grid-cols-12 gap-34 align-items-start">
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-sublist">
+                                                        <ul>
+                                                            <li>Web development</li>
+                                                            <li>No-code build</li>
+                                                            <li>Performance tuning</li>
+                                                            <li>CMS integration</li>
+                                                            <li>Accessibility audit</li>
+                                                            <li>Technical support</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-thumb">
+                                                        <img src="assets/img/services/home-02-service/service-03.jpg"
+                                                            alt="Technology service image" class="pt-da-service-img">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-da-service-panel" data-pt-tab-panel="activation">
+                                            <div class="d-grid grid-cols-12 gap-34 align-items-start">
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-sublist">
+                                                        <ul>
+                                                            <li>Campaign activation</li>
+                                                            <li>Launch planning</li>
+                                                            <li>Content rollout</li>
+                                                            <li>Social assets</li>
+                                                            <li>Measurement setup</li>
+                                                            <li>Optimization support</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-span-6 xs-span-12">
+                                                    <div class="pt-da-service-thumb">
+                                                        <img src="assets/img/services/home-02-service/service-04.jpg"
+                                                            alt="Activation service image" class="pt-da-service-img">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- service end -->
+
+
+                <!-- blog start -->
+                <div class="pt-da-blog-area pt-160 pb-160 pt-gray-bg-6">
+                    <div class="container">
+                        <div class="pt-da-blog-top mb-85">
+                            <div class="row">
+                                <div class="col-xl-3 col-lg-3 col-md-3 col-12">
+                                    <!-- Section Badge -->
+                                    <div class="pt__badge__section d-flex align-items-center justify-content-between mt-12 pt_fade_anim"
+                                        data-delay=".3">
+                                        <span class="p-relative ml-10">
+                                            Our blog
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="col-xl-7 col-lg-6 col-md-6 col-12">
+                                    <div class="pt-section-title-wrapper">
+                                        <h2 class="pt-section-title font-five pt-lowercase fns-70 fnw-500">
+                                            Read our latest articles <br>
+                                            and blog from Faizi
+                                        </h2>
+                                    </div>
+                                </div>
+                                <div
+                                    class="col-xl-2 col-lg-3 col-md-3 col-12 d-flex align-items-end justify-content-end">
+                                    <div class="pt-ma-about-btn pt_fade_anim" data-delay=".5" data-fade-from="top"
+                                        data-ease="bounce">
+                                        <a href="blog-standard.html" target="_blank"
+                                            class="pt_common_btn button__stroke" data-block="button">
+                                            <span class="button__flair"></span>
+                                            <span class="button__label d-flex align-items-center gap-1">
+                                                See all post
+                                                <img class="pt-spin-icon" src="assets/img/icon/sparkle.svg" alt="">
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-da-blog-bottom">
+                            <div class="d-grid grid-cols-12 gap-6">
+                                <div class="col-span-4 lg-span-4 md-span-6 xs-span-12">
+                                    <a href="blog-details.html" class="pt-da-blog-item p-relative pt_fade_anim"
+                                        data-delay=".3">
+                                        <div class="pt-da-blog-thumb mb-25">
+                                            <img src="assets/img/blog/blog-01.jpg" alt="Strategic Planning"
+                                                class="pt-da-blog-img">
+                                        </div>
+
+                                        <div class="pt-da-blog-meta">
+                                            <span class="pt-da-blog-tag pt-hover-fill">Development</span>
+                                            <span class="pt-da-blog-line"></span>
+                                            <span class="pt-da-blog-date">August 12, 2025</span>
+                                        </div>
+
+                                        <h3 class="pt-da-blog-post-title">
+                                            <span class="pt-title-underline">Our strategic planning ensures your brand's
+                                                vision aligns with market</span>
+                                        </h3>
+
+                                    </a>
+                                </div>
+                                <div class="col-span-4 lg-span-4 md-span-6 xs-span-12">
+                                    <a href="blog-details.html" class="pt-da-blog-item p-relative pt_fade_anim"
+                                        data-delay=".4">
+                                        <div class="pt-da-blog-thumb mb-25">
+                                            <img src="assets/img/blog/blog-02.jpg" alt="Strategic Planning"
+                                                class="pt-da-blog-img">
+                                        </div>
+
+                                        <div class="pt-da-blog-meta">
+                                            <span class="pt-da-blog-tag pt-hover-fill">Development</span>
+                                            <span class="pt-da-blog-line"></span>
+                                            <span class="pt-da-blog-date">August 12, 2025</span>
+                                        </div>
+
+                                        <h3 class="pt-da-blog-post-title">
+                                            <span class="pt-title-underline">Smart design systems that keep
+                                                your brand consistent</span>
+                                        </h3>
+
+                                    </a>
+                                </div>
+                                <div class="col-span-4 lg-span-4 md-span-12 xs-span-12">
+                                    <a href="blog-details.html" class="pt-da-blog-item p-relative pt_fade_anim"
+                                        data-delay=".5">
+                                        <div class="pt-da-blog-thumb mb-25">
+                                            <img src="assets/img/blog/blog-03.jpg" alt="Strategic Planning"
+                                                class="pt-da-blog-img">
+                                        </div>
+
+                                        <div class="pt-da-blog-meta">
+                                            <span class="pt-da-blog-tag pt-hover-fill">Development</span>
+                                            <span class="pt-da-blog-line"></span>
+                                            <span class="pt-da-blog-date">August 12, 2025</span>
+                                        </div>
+
+                                        <h3 class="pt-da-blog-post-title">
+                                            <span class="pt-title-underline">Creative storytelling that turns
+                                                customers into fans</span>
+                                        </h3>
+
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- blog end -->
+            </main>
+
+            <!-- footer section start -->
+            <footer class="pt-ma-footer-area pt-da-footer-area pt-110 pb-80 bg-black pt-border-radius-inherit ">
+                <div class="container">
+                    <div class="pt-ma-footer-top mb-80">
+                        <div class="grid grid-cols-12">
+                            <div class="col-span-12">
+                                <div class="pt-ma-footer-top-content">
+                                    <div class="pt-ma-footer-text">
+                                        <p>
+                                            Share your creative ideas with us and get back beautiful designs that
+                                            impress &
+                                            engage.
+                                        </p>
+                                        <h2
+                                            class="pt-ma-footer-title pt-text-white pt-border-color-white rotate-text-anim">
+                                            <a href="contact.html" class="text-scale-anim">
+                                                Let’s start a project
+                                                <svg class="ml-30" width="77" height="77" viewBox="0 0 77 77"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M74.0385 0H2.96154C1.32677 0 0 1.32677 0 2.96154C0 4.59631 1.32677 5.92308 2.96154 5.92308H66.8878L0.867731 71.9447C-0.28875 73.1011 -0.28875 74.9758 0.867731 76.1323C1.44671 76.7113 2.20338 77 2.96154 77C3.71969 77 4.47785 76.7113 5.05535 76.1323L71.0769 10.1107V74.0385C71.0769 75.6732 72.4037 77 74.0385 77C75.6732 77 77 75.6732 77 74.0385V2.96154C77 1.32677 75.6732 0 74.0385 0Z"
+                                                        fill="currentColor" />
+                                                </svg>
+                                            </a>
+                                        </h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-ma-footer-bottom">
+                        <div class="d-grid grid-cols-12 gap-6">
+                            <div class="col-span-3 md-span-6 xs-span-12">
+                                <div class="pt-ma-footer-widget pt_fade_anim" data-delay=".3">
+                                    <h3 class="pt-ma-footer-list-title">
+                                        Las Vegas, NV, USA
+                                    </h3>
+                                    <ul class="pt-ma-footer-list">
+                                        <li>
+                                            <a href="#" target="_blank" class="common__border">201 Spear Street, <br>San
+                                                Francisco, CA, USA</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-span-3 md-span-6 xs-span-12">
+                                <div class="pt-ma-footer-widget pt_fade_anim" data-delay=".5">
+                                    <h3 class="pt-ma-footer-list-title">
+                                        Start a conversation
+                                    </h3>
+                                    <ul class="pt-ma-footer-list">
+                                        <li>
+                                            <a href="mailto:work@outline2design.com" class="common__border">
+                                                work@outline2design.com
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a href="mailto:work@outline2design.com" class="common__border">
+                                                work@outline2design.com
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-span-4 md-span-6 xs-span-12">
+                                <div class="pt-ma-footer-widget pt_fade_anim" data-delay=".7">
+                                    <h3 class="pt-ma-footer-list-title">
+                                        © 2026 <a href="#" class="common__border">Faizi</a>, All rights reserved.
+                                    </h3>
+                                    <ul class="pt-ma-footer-list">
+                                        <li>
+                                            <a href="#" target="_blank" class="common__border">
+                                                Privacy Policy
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank" class="common__border">
+                                                Terms and Conditions
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-span-2 md-span-6 xs-span-12">
+                                <ul class="pt-ma-footer-list pt_fade_anim" data-delay=".9">
+                                    <li>
+                                        <a href="#" target="_blank" class="common__border">
+                                            Dribbble
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" target="_blank" class="common__border">
+                                            Behance
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" target="_blank" class="common__border">
+                                            Instagram
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" target="_blank" class="common__border">
+                                            Facebook
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" target="_blank" class="common__border">
+                                            Twitter
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <!-- footer section end -->
+        </div>
+    </div>
+
+
+
+    <!-- script link -->
+    <script src="assets/js/vendor/jquery.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slider-active.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/ScrollSmoother.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/CustomEase.min.js"></script>
+    <script src="assets/js/purecounter.js"></script>
+    <script src="assets/js/ripple.js"></script>
+    <script src="assets/js/pace.min.js"></script>
+    <script src="assets/js/preloader.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+
+</html>
